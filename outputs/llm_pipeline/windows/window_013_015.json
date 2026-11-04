@@ -1,0 +1,66 @@
+{
+  "recipes": [
+    {
+      "data_chunks": {
+        "title": "Masala Dosa",
+        "ingredients": "3 cups dosa batter (rice and urad dal, fermented)\n3 potatoes, boiled and cubed\n2 tbsp oil\n1 tsp mustard seeds\n1 tsp urad dal\n1 onion, sliced\n1 green chili, chopped\n1/2 tsp turmeric\nA few curry leaves\nSalt to taste",
+        "steps": "1. For filling, heat oil, crackle mustard seeds and urad dal, add curry leaves, onion, and chili; saute until soft.\n2. Add turmeric and potatoes, mash lightly, season with salt, and cook 5 minutes.\n3. Heat a flat griddle, pour a ladle of batter and spread thin in a circle.\n4. Drizzle oil around edges, cook until golden and crisp underneath.\n5. Place a portion of potato filling on one side, fold dosa over, and serve with chutney and sambar."
+      },
+      "metadata": {
+        "page_number": 13,
+        "level_of_flavour": "Medium",
+        "source": "Cookbook - Page 13",
+        "flavour": "Spicy"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Baingan Bharta",
+        "ingredients": "1 large eggplant\n3 tbsp oil\n1 onion, finely chopped\n2 tomatoes, chopped\n1 tbsp ginger-garlic paste\n1 green chili, chopped\n1 tsp cumin seeds\n1/2 tsp turmeric\n1 tsp coriander powder\nSalt to taste\nCilantro for garnish",
+        "steps": "1. Char eggplant directly over a flame or under a broiler until skin blisters and flesh softens, about 15 minutes.\n2. Cool, peel, and mash.\n3. Heat oil, crackle cumin, saute onion until golden, add ginger-garlic paste and chili.\n4. Add tomatoes and dry spices, cook until pulpy.\n5. Stir in mashed eggplant and salt, cook 8-10 minutes until well combined.\n6. Garnish with cilantro and serve with roti."
+      },
+      "metadata": {
+        "page_number": 13,
+        "level_of_flavour": "Medium",
+        "source": "Cookbook - Page 13",
+        "flavour": "Spicy"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Gulab Jamun",
+        "ingredients": "1 cup milk powder\n3 tbsp all-purpose flour\n1/4 tsp baking soda\n2 tbsp ghee, melted\n2-3 tbsp milk\nOil or ghee for deep frying\n2 cups sugar\n2 cups water\n4 green cardamom pods, crushed\n1 tsp rose water",
+        "steps": "1. Make sugar syrup by simmering sugar, water, and cardamom for 10 minutes; keep warm.\n2. Mix milk powder, flour, and baking soda. Add ghee and enough milk to form a soft, smooth dough.\n3. Shape into smooth, crack-free balls about the size of a walnut.\n4. Heat oil on medium-low and fry balls slowly, stirring gently, until evenly deep brown, about 8 minutes.\n5. Drain and immediately soak in warm sugar syrup for at least 30 minutes before serving."
+      },
+      "metadata": {
+        "page_number": 14,
+        "level_of_flavour": "Medium",
+        "source": "Cookbook - Page 14",
+        "flavour": "Sweet"
+      }
+    }
+  ],
+  "chunks": [
+    {
+      "title": "Masala Dosa",
+      "content": "Masala Dosa\n3 cups dosa batter (rice and urad dal, fermented)\n3 potatoes, boiled and cubed\n2 tbsp oil\n1 tsp mustard seeds\n1 tsp urad dal\n1 onion, sliced\n1 green chili, chopped\n1/2 tsp turmeric\nA few curry leaves\nSalt to taste\n\n1. For filling, heat oil, crackle mustard seeds and urad dal, add curry leaves, onion, and chili; saute until soft.\n2. Add turmeric and potatoes, mash lightly, season with salt, and cook 5 minutes.\n3. Heat a flat griddle, pour a ladle of batter and spread thin in a circle.\n4. Drizzle oil around edges, cook until golden and crisp underneath.\n5. Place a portion of potato filling on one side, fold dosa over, and serve with chutney and sambar.",
+      "chunk_type": "recipe",
+      "page_start": 13,
+      "page_end": 13
+    },
+    {
+      "title": "Baingan Bharta",
+      "content": "Baingan Bharta\n1 large eggplant\n3 tbsp oil\n1 onion, finely chopped\n2 tomatoes, chopped\n1 tbsp ginger-garlic paste\n1 green chili, chopped\n1 tsp cumin seeds\n1/2 tsp turmeric\n1 tsp coriander powder\nSalt to taste\nCilantro for garnish\n\n1. Char eggplant directly over a flame or under a broiler until skin blisters and flesh softens, about 15 minutes.\n2. Cool, peel, and mash.\n3. Heat oil, crackle cumin, saute onion until golden, add ginger-garlic paste and chili.\n4. Add tomatoes and dry spices, cook until pulpy.\n5. Stir in mashed eggplant and salt, cook 8-10 minutes until well combined.\n6. Garnish with cilantro and serve with roti.",
+      "chunk_type": "recipe",
+      "page_start": 13,
+      "page_end": 14
+    },
+    {
+      "title": "Gulab Jamun",
+      "content": "Gulab Jamun\n1 cup milk powder\n3 tbsp all-purpose flour\n1/4 tsp baking soda\n2 tbsp ghee, melted\n2-3 tbsp milk\nOil or ghee for deep frying\n2 cups sugar\n2 cups water\n4 green cardamom pods, crushed\n1 tsp rose water\n\n1. Make sugar syrup by simmering sugar, water, and cardamom for 10 minutes; keep warm.\n2. Mix milk powder, flour, and baking soda. Add ghee and enough milk to form a soft, smooth dough.\n3. Shape into smooth, crack-free balls about the size of a walnut.\n4. Heat oil on medium-low and fry balls slowly, stirring gently, until evenly deep brown, about 8 minutes.\n5. Drain and immediately soak in warm sugar syrup for at least 30 minutes before serving.",
+      "chunk_type": "recipe",
+      "page_start": 14,
+      "page_end": 14
+    }
+  ]
+}

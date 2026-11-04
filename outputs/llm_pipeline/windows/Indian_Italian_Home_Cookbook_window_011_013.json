@@ -1,0 +1,106 @@
+{
+  "recipes": [
+    {
+      "data_chunks": {
+        "title": "Malai Kofta",
+        "ingredients": "2 potatoes, boiled and mashed\n150g paneer, grated\n2 tbsp cornflour\nOil for frying\n2 tomatoes, pureed\n1 onion, pureed\n2 tbsp cashew paste\n1 tsp garam masala\n1/2 tsp turmeric\n1/4 cup cream\n2 tbsp butter\nSalt to taste",
+        "steps": "1 Mix mashed potato, paneer, cornflour, and salt. Shape into small balls and deep-fry until golden. Drain.\n2 In a pan, melt butter, saute onion puree until golden, add tomato puree and cashew paste.\n3 Cook until the mixture thickens and oil separates, then add turmeric and garam masala.\n4 Add 1 cup water, simmer 10 minutes, then stir in cream.\n5 Add kofta balls just before serving to keep them from softening too much."
+      },
+      "metadata": {
+        "page_number": 11,
+        "level_of_flavour": "Medium",
+        "source": "Indian_Italian_Home_Cookbook.pdf - Page 11",
+        "flavour": "Spicy"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Vegetable Pulao",
+        "ingredients": "1.5 cups basmati rice, soaked 20 min\n2 tbsp ghee\n1 tsp cumin seeds\n1 bay leaf, 2 cloves, 1 cinnamon stick\n1 onion, sliced\n1 cup mixed vegetables (carrots, peas, beans)\n1 tsp ginger-garlic paste\n1/2 tsp garam masala\nSalt to taste",
+        "steps": "1 Heat ghee, crackle cumin and whole spices, saute onion until translucent.\n2 Add ginger-garlic paste and vegetables, saute 3 minutes.\n3 Add drained rice and garam masala, stir gently to coat.\n4 Add 2.5 cups water and salt, bring to a boil, then cover and simmer on low 15 minutes.\n5 Rest 5 minutes off heat, then fluff with a fork and serve."
+      },
+      "metadata": {
+        "page_number": 11,
+        "level_of_flavour": "Medium",
+        "source": "Indian_Italian_Home_Cookbook.pdf - Page 11",
+        "flavour": "Spicy"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Egg Curry",
+        "ingredients": "6 eggs, hard-boiled and peeled\n3 tbsp oil\n1 onion, finely chopped\n2 tomatoes, pureed\n1 tbsp ginger-garlic paste\n1 tsp turmeric\n1 tsp coriander powder\n1 tsp chili powder\n1/2 tsp garam masala\nSalt to taste\nCilantro for garnish",
+        "steps": "1 Lightly slit or prick the boiled eggs and shallow fry until golden spots appear. Set aside.\n2 Heat oil, saute onion until golden, add ginger-garlic paste and cook 1 minute.\n3 Stir in tomato puree and dry spices, cook until oil separates, about 8 minutes.\n4 Add 1 cup water, simmer 10 minutes, then add fried eggs and simmer 5 more minutes.\n5 Finish with garam masala and cilantro; serve with rice or roti."
+      },
+      "metadata": {
+        "page_number": 12,
+        "level_of_flavour": "Medium",
+        "source": "Indian_Italian_Home_Cookbook.pdf - Page 12",
+        "flavour": "Spicy"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Masala Dosa",
+        "ingredients": "3 cups dosa batter (rice and urad dal, fermented)\n3 potatoes, boiled and cubed\n2 tbsp oil\n1 tsp mustard seeds\n1 tsp urad dal\n1 onion, sliced\n1 green chili, chopped\n1/2 tsp turmeric\nA few curry leaves\nSalt to taste",
+        "steps": "1 For filling, heat oil, crackle mustard seeds and urad dal, add curry leaves, onion, and chili; saute until soft.\n2 Add turmeric and potatoes, mash lightly, season with salt, and cook 5 minutes.\n3 Heat a flat griddle, pour a ladle of batter and spread thin in a circle.\n4 Drizzle oil around edges, cook until golden and crisp underneath.\n5 Place a portion of potato filling on one side, fold dosa over, and serve with chutney and sambar."
+      },
+      "metadata": {
+        "page_number": 13,
+        "level_of_flavour": "Medium",
+        "source": "Indian_Italian_Home_Cookbook.pdf - Page 13",
+        "flavour": "Spicy"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Baingan Bharta",
+        "ingredients": "1 large eggplant\n3 tbsp oil\n1 onion, finely chopped\n2 tomatoes, chopped\n1 tbsp ginger-garlic paste\n1 green chili, chopped\n1 tsp cumin seeds\n1/2 tsp turmeric\n1 tsp coriander powder\nSalt to taste\nCilantro for garnish",
+        "steps": "1 Roast or grill the eggplant until the skin is charred and the flesh is soft.\n2 Peel the charred skin and mash the flesh.\n3 Heat oil, add cumin seeds, then onion, ginger-garlic paste, and chili; sauté until onion is translucent.\n4 Add tomatoes, turmeric, coriander powder, and salt; cook until tomatoes soften.\n5 Stir in the mashed eggplant and cook for 5 minutes.\n6 Garnish with cilantro and serve with roti or rice."
+      },
+      "metadata": {
+        "page_number": 13,
+        "level_of_flavour": "Medium",
+        "source": "Indian_Italian_Home_Cookbook.pdf - Page 13",
+        "flavour": "Spicy"
+      }
+    }
+  ],
+  "chunks": [
+    {
+      "title": "Malai Kofta",
+      "content": "Malai Kofta\nServes 4 • 50 min\nINGREDIENTS\n2 potatoes, boiled and mashed\n150g paneer, grated\n2 tbsp cornflour\nOil for frying\n2 tomatoes, pureed\n1 onion, pureed\n2 tbsp cashew paste\n1 tsp garam masala\n1/2 tsp turmeric\n1/4 cup cream\n2 tbsp butter\nSalt to taste\nMETHOD\n1 Mix mashed potato, paneer, cornflour, and salt. Shape into small balls and deep-fry until golden. Drain.\n2 In a pan, melt butter, saute onion puree until golden, add tomato puree and cashew paste.\n3 Cook until the mixture thickens and oil separates, then add turmeric and garam masala.\n4 Add 1 cup water, simmer 10 minutes, then stir in cream.\n5 Add kofta balls just before serving to keep them from softening too much.",
+      "chunk_type": "recipe",
+      "page_start": 11,
+      "page_end": 11
+    },
+    {
+      "title": "Vegetable Pulao",
+      "content": "Vegetable Pulao\nServes 4 • 30 min\nINGREDIENTS\n1.5 cups basmati rice, soaked 20 min\n2 tbsp ghee\n1 tsp cumin seeds\n1 bay leaf, 2 cloves, 1 cinnamon stick\n1 onion, sliced\n1 cup mixed vegetables (carrots, peas, beans)\n1 tsp ginger-garlic paste\n1/2 tsp garam masala\nSalt to taste\nMETHOD\n1 Heat ghee, crackle cumin and whole spices, saute onion until translucent.\n2 Add ginger-garlic paste and vegetables, saute 3 minutes.\n3 Add drained rice and garam masala, stir gently to coat.\n4 Add 2.5 cups water and salt, bring to a boil, then cover and simmer on low 15 minutes.\n5 Rest 5 minutes off heat, then fluff with a fork and serve.",
+      "chunk_type": "recipe",
+      "page_start": 11,
+      "page_end": 11
+    },
+    {
+      "title": "Egg Curry",
+      "content": "Egg Curry\nServes 4 • 35 min\nINGREDIENTS\n6 eggs, hard-boiled and peeled\n3 tbsp oil\n1 onion, finely chopped\n2 tomatoes, pureed\n1 tbsp ginger-garlic paste\n1 tsp turmeric\n1 tsp coriander powder\n1 tsp chili powder\n1/2 tsp garam masala\nSalt to taste\nCilantro for garnish\nMETHOD\n1 Lightly slit or prick the boiled eggs and shallow fry until golden spots appear. Set aside.\n2 Heat oil, saute onion until golden, add ginger-garlic paste and cook 1 minute.\n3 Stir in tomato puree and dry spices, cook until oil separates, about 8 minutes.\n4 Add 1 cup water, simmer 10 minutes, then add fried eggs and simmer 5 more minutes.\n5 Finish with garam masala and cilantro; serve with rice or roti.",
+      "chunk_type": "recipe",
+      "page_start": 12,
+      "page_end": 12
+    },
+    {
+      "title": "Masala Dosa",
+      "content": "Masala Dosa\nServes 4 • 40 min + fermenting\nINGREDIENTS\n3 cups dosa batter (rice and urad dal, fermented)\n3 potatoes, boiled and cubed\n2 tbsp oil\n1 tsp mustard seeds\n1 tsp urad dal\n1 onion, sliced\n1 green chili, chopped\n1/2 tsp turmeric\nA few curry leaves\nSalt to taste\nMETHOD\n1 For filling, heat oil, crackle mustard seeds and urad dal, add curry leaves, onion, and chili; saute until soft.\n2 Add turmeric and potatoes, mash lightly, season with salt, and cook 5 minutes.\n3 Heat a flat griddle, pour a ladle of batter and spread thin in a circle.\n4 Drizzle oil around edges, cook until golden and crisp underneath.\n5 Place a portion of potato filling on one side, fold dosa over, and serve with chutney and sambar.",
+      "chunk_type": "recipe",
+      "page_start": 13,
+      "page_end": 13
+    },
+    {
+      "title": "Baingan Bharta",
+      "content": "Baingan Bharta\nServes 4 • 40 min\nINGREDIENTS\n1 large eggplant\n3 tbsp oil\n1 onion, finely chopped\n2 tomatoes, chopped\n1 tbsp ginger-garlic paste\n1 green chili, chopped\n1 tsp cumin seeds\n1/2 tsp turmeric\n1 tsp coriander powder\nSalt to taste\nCilantro for garnish\nMETHOD\n1 Roast or grill the eggplant until the skin is charred and the flesh is soft.\n2 Peel the charred skin and mash the flesh.\n3 Heat oil, add cumin seeds, then onion, ginger-garlic paste, and chili; sauté until onion is translucent.\n4 Add tomatoes, turmeric, coriander powder, and salt; cook until tomatoes soften.\n5 Stir in the mashed eggplant and cook for 5 minutes.\n6 Garnish with cilantro and serve with roti or rice.",
+      "chunk_type": "recipe",
+      "page_start": 13,
+      "page_end": 13
+    }
+  ]
+}

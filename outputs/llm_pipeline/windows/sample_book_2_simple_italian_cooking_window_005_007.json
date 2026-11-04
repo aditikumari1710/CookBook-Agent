@@ -1,0 +1,87 @@
+{
+  "recipes": [
+    {
+      "data_chunks": {
+        "title": "Caprese-Inspired Salad",
+        "ingredients": "• 2 ripe tomatoes, sliced\n• 150 g fresh mozzarella, sliced\n• A handful of fresh basil leaves\n• 1 tbsp extra-virgin olive oil\n• 1 tsp balsamic vinegar or glaze (optional)\n• Flaky salt and black pepper",
+        "steps": "1. Arrange tomato and mozzarella slices on a plate, alternating them.\n2. Tuck basil leaves between the slices.\n3. Drizzle with olive oil and balsamic vinegar, if using.\n4. Season lightly with salt and pepper and serve immediately."
+      },
+      "metadata": {
+        "page_number": 5,
+        "level_of_flavour": "Medium",
+        "source": "sample_book_2_simple_italian_cooking.pdf - Page 5",
+        "flavour": "Salty"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Garlic and Lemon Roast Vegetables",
+        "ingredients": "• 1 zucchini, cut into chunks\n• 1 red bell pepper, chopped\n• 1 small red onion, cut into wedges\n• 200 g cherry tomatoes\n• 2 tbsp olive oil\n• 2 garlic cloves, minced\n• 1 tsp dried Italian herbs\n• 1 tbsp lemon juice\n• Salt and black pepper to taste",
+        "steps": "1. Heat the oven to 220°C (200°C fan). Line a baking tray if desired.\n2. Place zucchini, pepper, onion, and tomatoes on the tray. Add olive oil, garlic, herbs, salt, and pepper; toss well.\n3. Spread vegetables in a single layer so they roast rather than steam.\n4. Roast for 25–35 minutes, turning once, until tender with browned edges.\n5. Finish with lemon juice and serve as a side dish or toss with cooked pasta."
+      },
+      "metadata": {
+        "page_number": 6,
+        "level_of_flavour": "Medium",
+        "source": "sample_book_2_simple_italian_cooking.pdf - Page 6",
+        "flavour": "Sour"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Spinach and Ricotta Toast",
+        "ingredients": "• 2 thick slices rustic bread\n• 1 cup fresh spinach\n• 1/2 cup ricotta\n• 1 small garlic clove, halved\n• 1 tsp olive oil\n• A pinch of nutmeg (optional)\n• Salt and black pepper",
+        "steps": "1. Toast the bread until crisp at the edges.\n2. Heat olive oil in a pan and wilt the spinach for 1–2 minutes. Season lightly.\n3. Mix ricotta with salt, pepper, and nutmeg if using.\n4. Rub the cut garlic over the warm toast, then spread ricotta on top.\n5. Add the spinach and serve immediately."
+      },
+      "metadata": {
+        "page_number": 7,
+        "level_of_flavour": "Medium",
+        "source": "sample_book_2_simple_italian_cooking.pdf - Page 7",
+        "flavour": "Salty"
+      }
+    }
+  ],
+  "chunks": [
+    {
+      "title": "Caprese-Inspired Salad",
+      "content": "• 2 ripe tomatoes, sliced\n• 150 g fresh mozzarella, sliced\n• A handful of fresh basil leaves\n• 1 tbsp extra-virgin olive oil\n• 1 tsp balsamic vinegar or glaze (optional)\n• Flaky salt and black pepper",
+      "chunk_type": "ingredients",
+      "page_start": 5,
+      "page_end": 5
+    },
+    {
+      "title": "Caprese-Inspired Salad",
+      "content": "1. Arrange tomato and mozzarella slices on a plate, alternating them.\n2. Tuck basil leaves between the slices.\n3. Drizzle with olive oil and balsamic vinegar, if using.\n4. Season lightly with salt and pepper and serve immediately.",
+      "chunk_type": "steps",
+      "page_start": 5,
+      "page_end": 5
+    },
+    {
+      "title": "Garlic and Lemon Roast Vegetables",
+      "content": "• 1 zucchini, cut into chunks\n• 1 red bell pepper, chopped\n• 1 small red onion, cut into wedges\n• 200 g cherry tomatoes\n• 2 tbsp olive oil\n• 2 garlic cloves, minced\n• 1 tsp dried Italian herbs\n• 1 tbsp lemon juice\n• Salt and black pepper to taste",
+      "chunk_type": "ingredients",
+      "page_start": 6,
+      "page_end": 6
+    },
+    {
+      "title": "Garlic and Lemon Roast Vegetables",
+      "content": "1. Heat the oven to 220°C (200°C fan). Line a baking tray if desired.\n2. Place zucchini, pepper, onion, and tomatoes on the tray. Add olive oil, garlic, herbs, salt, and pepper; toss well.\n3. Spread vegetables in a single layer so they roast rather than steam.\n4. Roast for 25–35 minutes, turning once, until tender with browned edges.\n5. Finish with lemon juice and serve as a side dish or toss with cooked pasta.",
+      "chunk_type": "steps",
+      "page_start": 6,
+      "page_end": 6
+    },
+    {
+      "title": "Spinach and Ricotta Toast",
+      "content": "• 2 thick slices rustic bread\n• 1 cup fresh spinach\n• 1/2 cup ricotta\n• 1 small garlic clove, halved\n• 1 tsp olive oil\n• A pinch of nutmeg (optional)\n• Salt and black pepper",
+      "chunk_type": "ingredients",
+      "page_start": 7,
+      "page_end": 7
+    },
+    {
+      "title": "Spinach and Ricotta Toast",
+      "content": "1. Toast the bread until crisp at the edges.\n2. Heat olive oil in a pan and wilt the spinach for 1–2 minutes. Season lightly.\n3. Mix ricotta with salt, pepper, and nutmeg if using.\n4. Rub the cut garlic over the warm toast, then spread ricotta on top.\n5. Add the spinach and serve immediately.",
+      "chunk_type": "steps",
+      "page_start": 7,
+      "page_end": 7
+    }
+  ]
+}

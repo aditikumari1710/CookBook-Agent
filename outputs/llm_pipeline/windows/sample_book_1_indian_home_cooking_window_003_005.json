@@ -1,0 +1,87 @@
+{
+  "recipes": [
+    {
+      "data_chunks": {
+        "title": "Vegetable Poha",
+        "ingredients": "2 cups thick poha (flattened rice)\n1 small onion, finely chopped\n1 small potato, diced (optional)\n2 tbsp peas\n1 green chilli, sliced (optional)\n1/2 tsp mustard seeds\n8–10 curry leaves\n1/4 tsp turmeric\n1 tbsp oil\n1 tbsp lemon juice\nSalt to taste\n2 tbsp chopped coriander\n2 tbsp roasted peanuts (optional)",
+        "steps": "1. Rinse the poha briefly in a sieve, drain, and let it soften for 5 minutes. Fluff gently with a fork.\n2. Heat oil in a pan. Add mustard seeds; when they pop, add curry leaves, onion, chilli, and potato if using.\n3. Cook until the onion softens and the potato is nearly tender. Add peas, turmeric, and salt; cook for 2 minutes.\n4. Fold in the poha and mix gently over low heat for 2–3 minutes. Sprinkle a little water if it seems dry.\n5. Turn off the heat. Add lemon juice and coriander. Top with peanuts and serve warm."
+      },
+      "metadata": {
+        "page_number": 3,
+        "level_of_flavour": "Low",
+        "source": "sample_book_1_indian_home_cooking.pdf - Page 3",
+        "flavour": "Sour"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Moong Dal Khichdi",
+        "ingredients": "1/2 cup rice\n1/2 cup split yellow moong dal\n1 small carrot, diced\n1/4 tsp turmeric\n1/2 tsp cumin seeds\n1 tsp ghee or oil\n4 cups water (adjust for texture)\nSalt to taste\n1/2 tsp grated ginger (optional)",
+        "steps": "1. Rinse rice and dal together until the water is mostly clear. Drain.\n2. Heat ghee or oil in a pressure cooker. Add cumin and ginger, if using, and stir briefly.\n3. Add carrot, rice, dal, turmeric, salt, and water. Stir to combine.\n4. Pressure-cook for about 3 whistles, then allow pressure to release naturally. Timing varies by cooker.\n5. Stir until creamy. Add hot water if you prefer a softer consistency, then serve warm."
+      },
+      "metadata": {
+        "page_number": 4,
+        "level_of_flavour": "Low",
+        "source": "sample_book_1_indian_home_cooking.pdf - Page 4",
+        "flavour": "Sweet"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Tomato Paneer Curry",
+        "ingredients": "250 g paneer, cubed\n3 medium tomatoes, chopped\n1 medium onion, chopped\n1 tsp ginger-garlic paste\n1 tbsp oil\n1/2 tsp cumin seeds\n1/2 tsp coriander powder\n1/4 tsp turmeric\n1/2 tsp garam masala\n1/3 cup water\n2 tbsp cream or yogurt (optional)\nSalt and chilli powder to taste\nChopped coriander to garnish",
+        "steps": "1. Heat oil in a pan. Add cumin, then onion; cook until golden and soft.\n2. Add ginger-garlic paste and cook for 30 seconds. Add tomatoes, turmeric, coriander powder, salt, and chilli powder.\n3. Cook until tomatoes break down and the mixture thickens, about 7–9 minutes. Add a splash of water if needed.\n4. Blend the sauce for a smooth texture, if desired, then return it to the pan.\n5. Add water and paneer. Simmer gently for 5–6 minutes. Stir in cream or yogurt off the heat, if using, and finish with garam masala and coriander."
+      },
+      "metadata": {
+        "page_number": 5,
+        "level_of_flavour": "Medium",
+        "source": "sample_book_1_indian_home_cooking.pdf - Page 5",
+        "flavour": "Sour"
+      }
+    }
+  ],
+  "chunks": [
+    {
+      "title": "Vegetable Poha Ingredients",
+      "content": "2 cups thick poha (flattened rice)\n1 small onion, finely chopped\n1 small potato, diced (optional)\n2 tbsp peas\n1 green chilli, sliced (optional)\n1/2 tsp mustard seeds\n8–10 curry leaves\n1/4 tsp turmeric\n1 tbsp oil\n1 tbsp lemon juice\nSalt to taste\n2 tbsp chopped coriander\n2 tbsp roasted peanuts (optional)",
+      "chunk_type": "ingredients",
+      "page_start": 3,
+      "page_end": 3
+    },
+    {
+      "title": "Vegetable Poha Steps",
+      "content": "1. Rinse the poha briefly in a sieve, drain, and let it soften for 5 minutes. Fluff gently with a fork.\n2. Heat oil in a pan. Add mustard seeds; when they pop, add curry leaves, onion, chilli, and potato if using.\n3. Cook until the onion softens and the potato is nearly tender. Add peas, turmeric, and salt; cook for 2 minutes.\n4. Fold in the poha and mix gently over low heat for 2–3 minutes. Sprinkle a little water if it seems dry.\n5. Turn off the heat. Add lemon juice and coriander. Top with peanuts and serve warm.",
+      "chunk_type": "steps",
+      "page_start": 3,
+      "page_end": 3
+    },
+    {
+      "title": "Moong Dal Khichdi Ingredients",
+      "content": "1/2 cup rice\n1/2 cup split yellow moong dal\n1 small carrot, diced\n1/4 tsp turmeric\n1/2 tsp cumin seeds\n1 tsp ghee or oil\n4 cups water (adjust for texture)\nSalt to taste\n1/2 tsp grated ginger (optional)",
+      "chunk_type": "ingredients",
+      "page_start": 4,
+      "page_end": 4
+    },
+    {
+      "title": "Moong Dal Khichdi Steps",
+      "content": "1. Rinse rice and dal together until the water is mostly clear. Drain.\n2. Heat ghee or oil in a pressure cooker. Add cumin and ginger, if using, and stir briefly.\n3. Add carrot, rice, dal, turmeric, salt, and water. Stir to combine.\n4. Pressure-cook for about 3 whistles, then allow pressure to release naturally. Timing varies by cooker.\n5. Stir until creamy. Add hot water if you prefer a softer consistency, then serve warm.",
+      "chunk_type": "steps",
+      "page_start": 4,
+      "page_end": 4
+    },
+    {
+      "title": "Tomato Paneer Curry Ingredients",
+      "content": "250 g paneer, cubed\n3 medium tomatoes, chopped\n1 medium onion, chopped\n1 tsp ginger-garlic paste\n1 tbsp oil\n1/2 tsp cumin seeds\n1/2 tsp coriander powder\n1/4 tsp turmeric\n1/2 tsp garam masala\n1/3 cup water\n2 tbsp cream or yogurt (optional)\nSalt and chilli powder to taste\nChopped coriander to garnish",
+      "chunk_type": "ingredients",
+      "page_start": 5,
+      "page_end": 5
+    },
+    {
+      "title": "Tomato Paneer Curry Steps",
+      "content": "1. Heat oil in a pan. Add cumin, then onion; cook until golden and soft.\n2. Add ginger-garlic paste and cook for 30 seconds. Add tomatoes, turmeric, coriander powder, salt, and chilli powder.\n3. Cook until tomatoes break down and the mixture thickens, about 7–9 minutes. Add a splash of water if needed.\n4. Blend the sauce for a smooth texture, if desired, then return it to the pan.\n5. Add water and paneer. Simmer gently for 5–6 minutes. Stir in cream or yogurt off the heat, if using, and finish with garam masala and coriander.",
+      "chunk_type": "steps",
+      "page_start": 5,
+      "page_end": 5
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "data_chunks": {
+    "title": "Masala Omelette",
+    "ingredients": "2 eggs\n2 tbsp finely chopped onion\n1 tbsp chopped tomato\n1 tbsp chopped coriander\n1 green chilli, finely chopped (optional)\nA pinch of turmeric\nSalt and pepper to taste\n1 tsp oil",
+    "steps": "1. Beat the eggs in a bowl with salt, pepper, and turmeric.\n2. Mix in onion, tomato, coriander, and chilli if using.\n3. Heat oil in a non-stick pan over medium heat. Pour in the egg mixture.\n4. Cook until the edges set, fold the omelette, and cook until the centre is fully set.\n5. Serve hot with toast or roti."
+  },
+  "metadata": {
+    "page_number": 8,
+    "level_of_flavour": "Medium",
+    "source": "sample_book_1_indian_home_cooking.pdf - Page 8",
+    "flavour": "Spicy"
+  }
+}

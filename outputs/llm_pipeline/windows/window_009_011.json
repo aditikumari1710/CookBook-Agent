@@ -1,0 +1,114 @@
+{
+  "recipes": [
+    {
+      "data_chunks": {
+        "title": "Tandoori Chicken",
+        "ingredients": "8 chicken drumsticks, skin scored\n1 cup yogurt\n2 tbsp lemon juice\n1 tbsp ginger-garlic paste\n2 tsp tandoori masala\n1 tsp paprika\n1/2 tsp turmeric\n1 tbsp mustard oil or vegetable oil\nSalt to taste",
+        "steps": "1. Whisk yogurt with lemon juice, ginger-garlic paste, all spices, oil, and salt.\n2. Coat chicken well and marinate at least 4 hours, ideally overnight.\n3. Preheat oven or grill to high heat (240C/460F).\n4. Roast or grill chicken, turning once, until charred and cooked through, about 25 minutes.\n5. Rest 5 minutes, then serve with lemon wedges and sliced onions."
+      },
+      "metadata": {
+        "page_number": 9,
+        "level_of_flavour": "Medium",
+        "source": "Cookbook - Page 9",
+        "flavour": "Spicy"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Vegetable Samosas",
+        "ingredients": "2 cups all-purpose flour\n4 tbsp oil, plus more for frying\n1/2 tsp ajwain (carom seeds)\n3 potatoes, boiled and mashed\n1/2 cup peas\n1 tsp cumin seeds\n1 tsp garam masala\n1 tsp coriander powder\n1 green chili, minced\n1 tsp ginger, grated\nSalt to taste",
+        "steps": "1. Make dough with flour, ajwain, 4 tbsp oil, salt, and enough water to form a firm dough. Rest 20 minutes.\n2. For filling, heat oil, crackle cumin, saute ginger and chili, add peas, spices, and mashed potato. Cook 5 minutes and cool.\n3. Divide dough into balls, roll into ovals, cut in half, and shape each into a cone.\n4. Fill cones with potato mixture, seal edges with water to form triangles.\n5. Heat oil to 160C/325F and fry samosas until golden and crisp, about 10 minutes.\n6. Drain and serve hot with chutney."
+      },
+      "metadata": {
+        "page_number": 9,
+        "level_of_flavour": "Medium",
+        "source": "Cookbook - Page 9",
+        "flavour": "Salty"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Rogan Josh",
+        "ingredients": "600g lamb shoulder, cubed\n1 cup yogurt\n4 tbsp ghee or oil\n2 onions, sliced\n1 tbsp ginger-garlic paste\n2 tsp Kashmiri chili powder\n1 tsp fennel powder\n1 tsp garam masala\n1/2 tsp turmeric\n4 green cardamom, 2 bay leaves, 1 cinnamon stick\nSalt to taste",
+        "steps": "1. Heat ghee, fry whole spices until fragrant, then saute onions until deep golden.\n2. Add ginger-garlic paste, cook 1 minute, then add lamb and sear until browned.\n3. Stir in chili powder, fennel, turmeric, and salt, then whisk in yogurt gradually.\n4. Add 1 cup water, cover, and simmer on low heat until lamb is tender, about 45 minutes.\n5. Stir in garam masala, adjust seasoning, and serve with rice or naan."
+      },
+      "metadata": {
+        "page_number": 10,
+        "level_of_flavour": "High",
+        "source": "Cookbook - Page 10",
+        "flavour": "Spicy"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Malai Kofta",
+        "ingredients": "2 potatoes, boiled and mashed\n150g paneer, grated\n2 tbsp cornflour\nOil for frying\n2 tomatoes, pureed\n1 onion, pureed\n2 tbsp cashew paste\n1 tsp garam masala\n1/2 tsp turmeric\n1/4 cup cream\n2 tbsp butter\nSalt to taste",
+        "steps": "1. Mix mashed potato, paneer, cornflour, and salt. Shape into small balls and deep-fry until golden. Drain.\n2. In a pan, melt butter, saute onion puree until golden, add tomato puree and cashew paste.\n3. Cook until the mixture thickens and oil separates, then add turmeric and garam masala.\n4. Add 1 cup water, simmer 10 minutes, then stir in cream.\n5. Add kofta balls just before serving to keep them from softening too much."
+      },
+      "metadata": {
+        "page_number": 11,
+        "level_of_flavour": "Medium",
+        "source": "Cookbook - Page 11",
+        "flavour": "Sweet"
+      }
+    }
+  ],
+  "chunks": [
+    {
+      "title": "Tandoori Chicken Ingredients",
+      "content": "8 chicken drumsticks, skin scored\n1 cup yogurt\n2 tbsp lemon juice\n1 tbsp ginger-garlic paste\n2 tsp tandoori masala\n1 tsp paprika\n1/2 tsp turmeric\n1 tbsp mustard oil or vegetable oil\nSalt to taste",
+      "chunk_type": "ingredients",
+      "page_start": 9,
+      "page_end": 9
+    },
+    {
+      "title": "Tandoori Chicken Steps",
+      "content": "1. Whisk yogurt with lemon juice, ginger-garlic paste, all spices, oil, and salt.\n2. Coat chicken well and marinate at least 4 hours, ideally overnight.\n3. Preheat oven or grill to high heat (240C/460F).\n4. Roast or grill chicken, turning once, until charred and cooked through, about 25 minutes.\n5. Rest 5 minutes, then serve with lemon wedges and sliced onions.",
+      "chunk_type": "steps",
+      "page_start": 9,
+      "page_end": 9
+    },
+    {
+      "title": "Vegetable Samosas Ingredients",
+      "content": "2 cups all-purpose flour\n4 tbsp oil, plus more for frying\n1/2 tsp ajwain (carom seeds)\n3 potatoes, boiled and mashed\n1/2 cup peas\n1 tsp cumin seeds\n1 tsp garam masala\n1 tsp coriander powder\n1 green chili, minced\n1 tsp ginger, grated\nSalt to taste",
+      "chunk_type": "ingredients",
+      "page_start": 9,
+      "page_end": 9
+    },
+    {
+      "title": "Vegetable Samosas Steps",
+      "content": "1. Make dough with flour, ajwain, 4 tbsp oil, salt, and enough water to form a firm dough. Rest 20 minutes.\n2. For filling, heat oil, crackle cumin, saute ginger and chili, add peas, spices, and mashed potato. Cook 5 minutes and cool.\n3. Divide dough into balls, roll into ovals, cut in half, and shape each into a cone.\n4. Fill cones with potato mixture, seal edges with water to form triangles.\n5. Heat oil to 160C/325F and fry samosas until golden and crisp, about 10 minutes.\n6. Drain and serve hot with chutney.",
+      "chunk_type": "steps",
+      "page_start": 9,
+      "page_end": 9
+    },
+    {
+      "title": "Rogan Josh Ingredients",
+      "content": "600g lamb shoulder, cubed\n1 cup yogurt\n4 tbsp ghee or oil\n2 onions, sliced\n1 tbsp ginger-garlic paste\n2 tsp Kashmiri chili powder\n1 tsp fennel powder\n1 tsp garam masala\n1/2 tsp turmeric\n4 green cardamom, 2 bay leaves, 1 cinnamon stick\nSalt to taste",
+      "chunk_type": "ingredients",
+      "page_start": 10,
+      "page_end": 10
+    },
+    {
+      "title": "Rogan Josh Steps",
+      "content": "1. Heat ghee, fry whole spices until fragrant, then saute onions until deep golden.\n2. Add ginger-garlic paste, cook 1 minute, then add lamb and sear until browned.\n3. Stir in chili powder, fennel, turmeric, and salt, then whisk in yogurt gradually.\n4. Add 1 cup water, cover, and simmer on low heat until lamb is tender, about 45 minutes.\n5. Stir in garam masala, adjust seasoning, and serve with rice or naan.",
+      "chunk_type": "steps",
+      "page_start": 10,
+      "page_end": 11
+    },
+    {
+      "title": "Malai Kofta Ingredients",
+      "content": "2 potatoes, boiled and mashed\n150g paneer, grated\n2 tbsp cornflour\nOil for frying\n2 tomatoes, pureed\n1 onion, pureed\n2 tbsp cashew paste\n1 tsp garam masala\n1/2 tsp turmeric\n1/4 cup cream\n2 tbsp butter\nSalt to taste",
+      "chunk_type": "ingredients",
+      "page_start": 11,
+      "page_end": 11
+    },
+    {
+      "title": "Malai Kofta Steps",
+      "content": "1. Mix mashed potato, paneer, cornflour, and salt. Shape into small balls and deep-fry until golden. Drain.\n2. In a pan, melt butter, saute onion puree until golden, add tomato puree and cashew paste.\n3. Cook until the mixture thickens and oil separates, then add turmeric and garam masala.\n4. Add 1 cup water, simmer 10 minutes, then stir in cream.\n5. Add kofta balls just before serving to keep them from softening too much.",
+      "chunk_type": "steps",
+      "page_start": 11,
+      "page_end": 11
+    }
+  ]
+}

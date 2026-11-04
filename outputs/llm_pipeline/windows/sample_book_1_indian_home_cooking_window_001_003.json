@@ -1,0 +1,40 @@
+{
+  "recipes": [
+    {
+      "data_chunks": {
+        "title": "Vegetable Poha",
+        "ingredients": "2 cups thick poha (flattened rice)\n1 small onion, finely chopped\n1 small potato, diced (optional)\n2 tbsp peas\n1 green chilli, sliced (optional)\n1/2 tsp mustard seeds\n8–10 curry leaves\n1/4 tsp turmeric\n1 tbsp oil\n1 tbsp lemon juice\nSalt to taste\n2 tbsp chopped coriander\n2 tbsp roasted peanuts (optional)",
+        "steps": "1. Rinse the poha briefly in a sieve, drain, and let it soften for 5 minutes. Fluff gently with a fork.\n2. Heat oil in a pan. Add mustard seeds; when they pop, add curry leaves, onion, chilli, and potato if using.\n3. Cook until the onion softens and the potato is nearly tender. Add peas, turmeric, and salt; cook for 2 minutes.\n4. Fold in the poha and mix gently over low heat for 2–3 minutes. Sprinkle a little water if it seems dry.\n5. Turn off the heat. Add lemon juice and coriander. Top with peanuts and serve warm."
+      },
+      "metadata": {
+        "page_number": 3,
+        "level_of_flavour": "Medium",
+        "source": "sample_book_1_indian_home_cooking.pdf - Page 3",
+        "flavour": "Sour"
+      }
+    }
+  ],
+  "chunks": [
+    {
+      "title": "Vegetable Poha",
+      "content": "2 cups thick poha (flattened rice)\n1 small onion, finely chopped\n1 small potato, diced (optional)\n2 tbsp peas\n1 green chilli, sliced (optional)\n1/2 tsp mustard seeds\n8–10 curry leaves\n1/4 tsp turmeric\n1 tbsp oil\n1 tbsp lemon juice\nSalt to taste\n2 tbsp chopped coriander\n2 tbsp roasted peanuts (optional)",
+      "chunk_type": "ingredients",
+      "page_start": 3,
+      "page_end": 3
+    },
+    {
+      "title": "Vegetable Poha",
+      "content": "1. Rinse the poha briefly in a sieve, drain, and let it soften for 5 minutes. Fluff gently with a fork.\n2. Heat oil in a pan. Add mustard seeds; when they pop, add curry leaves, onion, chilli, and potato if using.\n3. Cook until the onion softens and the potato is nearly tender. Add peas, turmeric, and salt; cook for 2 minutes.\n4. Fold in the poha and mix gently over low heat for 2–3 minutes. Sprinkle a little water if it seems dry.\n5. Turn off the heat. Add lemon juice and coriander. Top with peanuts and serve warm.",
+      "chunk_type": "steps",
+      "page_start": 3,
+      "page_end": 3
+    },
+    {
+      "title": "Vegetable Poha",
+      "content": "1. Vegetable Poha\nCategory: Breakfast Servings: 2\nPrep: 10 minutes Cook: 10 minutes\nFlavour profile: Mild, tangy\nIngredients\n2 cups thick poha (flattened rice)\n1 small onion, finely chopped\n1 small potato, diced (optional)\n2 tbsp peas\n1 green chilli, sliced (optional)\n1/2 tsp mustard seeds\n8–10 curry leaves\n1/4 tsp turmeric\n1 tbsp oil\n1 tbsp lemon juice\nSalt to taste\n2 tbsp chopped coriander\n2 tbsp roasted peanuts (optional)\nMethod\n1. Rinse the poha briefly in a sieve, drain, and let it soften for 5 minutes. Fluff gently with a fork.\n2. Heat oil in a pan. Add mustard seeds; when they pop, add curry leaves, onion, chilli, and potato if using.\n3. Cook until the onion softens and the potato is nearly tender. Add peas, turmeric, and salt; cook for 2 minutes.\n4. Fold in the poha and mix gently over low heat for 2–3 minutes. Sprinkle a little water if it seems dry.\n5. Turn off the heat. Add lemon juice and coriander. Top with peanuts and serve warm.",
+      "chunk_type": "recipe",
+      "page_start": 3,
+      "page_end": 3
+    }
+  ]
+}

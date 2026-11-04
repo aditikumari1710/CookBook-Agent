@@ -1,0 +1,67 @@
+{
+  "recipes": [
+    {
+      "data_chunks": {
+        "title": "Butter Chicken (Murgh Makhani)",
+        "ingredients": "500g boneless chicken thighs, cubed\n1 cup plain yogurt\n2 tbsp lemon juice\n2 tsp garam masala, divided\n2 tsp ground cumin\n1 tsp turmeric\n4 cloves garlic, minced\n1 tbsp ginger, grated\n4 tbsp butter\n1 onion, finely chopped\n400g canned tomato puree\n1 cup heavy cream\n1 tsp paprika\nSalt to taste\nFresh cilantro, chopped",
+        "steps": "1. Mix yogurt, lemon juice, 1 tsp garam masala, cumin, turmeric, half the garlic and ginger. Marinate chicken at least 1 hour, or overnight.\n2. Thread or pan‑sear marinated chicken over high heat until charred at edges, about 6‑8 minutes. Set aside.\n3. Melt butter in a large pan, saute onion until golden, then add remaining garlic and ginger; cook 1 minute.\n4. Stir in tomato puree, paprika, remaining garam masala, and salt. Simmer 15 minutes until thickened.\n5. Blend sauce until smooth if desired, return to pan, stir in cream and cooked chicken.\n6. Simmer 10 minutes, garnish with cilantro, and serve with rice or naan."
+      },
+      "metadata": {
+        "page_number": 5,
+        "level_of_flavour": "Medium",
+        "source": "Cookbook - Page 5",
+        "flavour": "Spicy"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Chana Masala",
+        "ingredients": "2 cans chickpeas, drained\n2 tbsp vegetable oil\n1 onion, finely chopped\n2 tomatoes, pureed",
+        "steps": ""
+      },
+      "metadata": {
+        "page_number": 5,
+        "level_of_flavour": "Medium",
+        "source": "Cookbook - Page 5",
+        "flavour": "Spicy"
+      }
+    }
+  ],
+  "chunks": [
+    {
+      "title": "Butter Chicken (Murgh Makhani)",
+      "content": "Butter Chicken (Murgh Makhani)\nServes 4 • 50 min\nINGREDIENTS\n500g boneless chicken thighs, cubed\n1 cup plain yogurt\n2 tbsp lemon juice\n2 tsp garam masala, divided\n2 tsp ground cumin\n1 tsp turmeric\n4 cloves garlic, minced\n1 tbsp ginger, grated\n4 tbsp butter\n1 onion, finely chopped\n400g canned tomato puree\n1 cup heavy cream\n1 tsp paprika\nSalt to taste\nFresh cilantro, chopped\nMETHOD\n1\nMix yogurt, lemon juice, 1 tsp garam masala, cumin, turmeric, half the garlic and ginger. Marinate chicken at least 1 hour, or overnight.\n2\nThread or pan‑sear marinated chicken over high heat until charred at edges, about 6‑8 minutes. Set aside.\n3\nMelt butter in a large pan, saute onion until golden, then add remaining garlic and ginger; cook 1 minute.\n4\nStir in tomato puree, paprika, remaining garam masala, and salt. Simmer 15 minutes until thickened.\n5\nBlend sauce until smooth if desired, return to pan, stir in cream and cooked chicken.\n6\nSimmer 10 minutes, garnish with cilantro, and serve with rice or naan.",
+      "chunk_type": "recipe",
+      "page_start": 5,
+      "page_end": 5
+    },
+    {
+      "title": "Butter Chicken (Murgh Makhani) Ingredients",
+      "content": "500g boneless chicken thighs, cubed\n1 cup plain yogurt\n2 tbsp lemon juice\n2 tsp garam masala, divided\n2 tsp ground cumin\n1 tsp turmeric\n4 cloves garlic, minced\n1 tbsp ginger, grated\n4 tbsp butter\n1 onion, finely chopped\n400g canned tomato puree\n1 cup heavy cream\n1 tsp paprika\nSalt to taste\nFresh cilantro, chopped",
+      "chunk_type": "ingredients",
+      "page_start": 5,
+      "page_end": 5
+    },
+    {
+      "title": "Butter Chicken (Murgh Makhani) Steps",
+      "content": "1. Mix yogurt, lemon juice, 1 tsp garam masala, cumin, turmeric, half the garlic and ginger. Marinate chicken at least 1 hour, or overnight.\n2. Thread or pan‑sear marinated chicken over high heat until charred at edges, about 6‑8 minutes. Set aside.\n3. Melt butter in a large pan, saute onion until golden, then add remaining garlic and ginger; cook 1 minute.\n4. Stir in tomato puree, paprika, remaining garam masala, and salt. Simmer 15 minutes until thickened.\n5. Blend sauce until smooth if desired, return to pan, stir in cream and cooked chicken.\n6. Simmer 10 minutes, garnish with cilantro, and serve with rice or naan.",
+      "chunk_type": "steps",
+      "page_start": 5,
+      "page_end": 5
+    },
+    {
+      "title": "Chana Masala",
+      "content": "Chana Masala\nServes 4 • 35 min\nINGREDIENTS\n2 cans chickpeas, drained\n2 tbsp vegetable oil\n1 onion, finely chopped\n2 tomatoes, pureed",
+      "chunk_type": "recipe",
+      "page_start": 5,
+      "page_end": 5
+    },
+    {
+      "title": "Chana Masala Ingredients",
+      "content": "2 cans chickpeas, drained\n2 tbsp vegetable oil\n1 onion, finely chopped\n2 tomatoes, pureed",
+      "chunk_type": "ingredients",
+      "page_start": 5,
+      "page_end": 5
+    }
+  ]
+}

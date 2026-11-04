@@ -1,0 +1,60 @@
+{
+  "recipes": [
+    {
+      "data_chunks": {
+        "title": "Cucumber Raita",
+        "ingredients": "• 1 cup plain yogurt, whisked\n• 1/2 cucumber, grated\n• 1/4 tsp roasted cumin powder\n• A pinch of black salt or regular salt\n• 1 tbsp chopped coriander or mint",
+        "steps": "1. Grate the cucumber and gently squeeze out excess liquid if very watery.\n2. Whisk the yogurt until smooth. Stir in cucumber, cumin powder, salt, and herbs.\n3. Chill for 10 minutes if desired. Stir once before serving."
+      },
+      "metadata": {
+        "page_number": 7,
+        "level_of_flavour": "Low",
+        "source": "sample_book_1_indian_home_cooking.pdf - Page 7",
+        "flavour": "Sour"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Masala Omelette",
+        "ingredients": "2 eggs\n2 tbsp finely chopped onion\n1 tbsp chopped tomato\n1 tbsp chopped coriander\n1 green chilli, finely chopped (optional)\nA pinch of turmeric\nSalt and pepper to taste\n1 tsp oil",
+        "steps": "1. Beat the eggs in a bowl with salt, pepper, and turmeric.\n2. Mix in onion, tomato, coriander, and chilli if using.\n3. Heat oil in a non-stick pan over medium heat. Pour in the egg mixture.\n4. Cook until the edges set, fold the omelette, and cook until the centre is fully set.\n5. Serve hot with toast or roti."
+      },
+      "metadata": {
+        "page_number": 8,
+        "level_of_flavour": "Medium",
+        "source": "sample_book_1_indian_home_cooking.pdf - Page 8",
+        "flavour": "Spicy"
+      }
+    }
+  ],
+  "chunks": [
+    {
+      "title": "Cucumber Raita Ingredients",
+      "content": "• 1 cup plain yogurt, whisked\n• 1/2 cucumber, grated\n• 1/4 tsp roasted cumin powder\n• A pinch of black salt or regular salt\n• 1 tbsp chopped coriander or mint",
+      "chunk_type": "ingredients",
+      "page_start": 7,
+      "page_end": 7
+    },
+    {
+      "title": "Cucumber Raita Steps",
+      "content": "1. Grate the cucumber and gently squeeze out excess liquid if very watery.\n2. Whisk the yogurt until smooth. Stir in cucumber, cumin powder, salt, and herbs.\n3. Chill for 10 minutes if desired. Stir once before serving.",
+      "chunk_type": "steps",
+      "page_start": 7,
+      "page_end": 7
+    },
+    {
+      "title": "Masala Omelette Ingredients",
+      "content": "2 eggs\n2 tbsp finely chopped onion\n1 tbsp chopped tomato\n1 tbsp chopped coriander\n1 green chilli, finely chopped (optional)\nA pinch of turmeric\nSalt and pepper to taste\n1 tsp oil",
+      "chunk_type": "ingredients",
+      "page_start": 8,
+      "page_end": 8
+    },
+    {
+      "title": "Masala Omelette Steps",
+      "content": "1. Beat the eggs in a bowl with salt, pepper, and turmeric.\n2. Mix in onion, tomato, coriander, and chilli if using.\n3. Heat oil in a non-stick pan over medium heat. Pour in the egg mixture.\n4. Cook until the edges set, fold the omelette, and cook until the centre is fully set.\n5. Serve hot with toast or roti.",
+      "chunk_type": "steps",
+      "page_start": 8,
+      "page_end": 8
+    }
+  ]
+}

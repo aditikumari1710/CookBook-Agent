@@ -1,0 +1,106 @@
+{
+  "recipes": [
+    {
+      "data_chunks": {
+        "title": "Osso Buco",
+        "ingredients": "4 veal shanks, tied\nFlour for dredging\n4 tbsp olive oil\n1 onion, 1 carrot, 1 celery stalk, diced\n3 cloves garlic, minced\n1 cup white wine\n400g canned crushed tomatoes\n1 cup beef or veal stock\n1 bay leaf\nZest of 1 lemon\n2 tbsp chopped parsley\nSalt and pepper",
+        "steps": "1 Season shanks and dredge in flour. Sear in olive oil over high heat until browned on all sides, then set aside.\n2 In the same pot, saute onion, carrot, and celery until softened, add garlic.\n3 Deglaze with white wine, scraping up browned bits, and reduce by half.\n4 Return shanks to pot, add tomatoes, stock, and bay leaf. Cover and braise on low heat 2 hours until tender.\n5 Mix lemon zest with chopped parsley for gremolata. Sprinkle over shanks just before serving."
+      },
+      "metadata": {
+        "page_number": 19,
+        "level_of_flavour": "Medium",
+        "source": "Indian_Italian_Home_Cookbook.pdf - Page 19",
+        "flavour": "Salty"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Caprese Salad",
+        "ingredients": "3 large ripe tomatoes, sliced\n250g fresh buffalo mozzarella, sliced\nFresh basil leaves\nExtra virgin olive oil\nBalsamic glaze\nFlaky salt and black pepper",
+        "steps": "1 Arrange alternating slices of tomato and mozzarella on a platter.\n2 Tuck basil leaves between the slices.\n3 Drizzle generously with olive oil and balsamic glaze.\n4 Season with flaky salt and freshly cracked pepper. Serve immediately."
+      },
+      "metadata": {
+        "page_number": 19,
+        "level_of_flavour": "Low",
+        "source": "Indian_Italian_Home_Cookbook.pdf - Page 19",
+        "flavour": "Sweet"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Pesto Genovese",
+        "ingredients": "2 cups fresh basil leaves\n1/3 cup pine nuts, lightly toasted\n2 cloves garlic\n2/3 cup extra virgin olive oil\n1/2 cup grated Parmesan\n1/4 cup grated Pecorino\nSalt to taste\n400g trofie or spaghetti, for serving",
+        "steps": "1 Blanch basil leaves in boiling water for 10 seconds, then shock in ice water and pat dry (keeps pesto vibrant green).\n2 Pulse basil, pine nuts, and garlic in a food processor until finely chopped.\n3 With the processor running, drizzle in olive oil until a coarse paste forms.\n4 Fold in Parmesan, Pecorino, and salt by hand to keep the cheese from turning gummy.\n5 Toss with hot cooked pasta, loosening with a splash of pasta water if needed."
+      },
+      "metadata": {
+        "page_number": 20,
+        "level_of_flavour": "Medium",
+        "source": "Indian_Italian_Home_Cookbook.pdf - Page 20",
+        "flavour": "Sweet"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Minestrone Soup",
+        "ingredients": "3 tbsp olive oil\n1 onion, 2 carrots, 2 celery stalks, diced\n2 cloves garlic, minced\n400g canned diced tomatoes\n1.5L vegetable stock\n1 zucchini, diced\n1 cup green beans, chopped\n400g canned cannellini beans, drained\n1 cup small pasta (ditalini or similar)\nParmesan rind, optional\nFresh basil and Parmesan to serve",
+        "steps": "1 Heat olive oil, saute onion, carrot, and celery until softened, about 8 minutes.\n2 Add garlic, cook 1 minute, then add tomatoes, stock, and Parmesan rind if using.\n3 Simmer 15 minutes, then add zucchini, green beans, and cannellini beans.\n4 Cook 10 minutes, add pasta, and cook until al dente, about 10 more minutes.\n5 Remove Parmesan rind, season to taste, and serve topped with basil and grated Parmesan."
+      },
+      "metadata": {
+        "page_number": 21,
+        "level_of_flavour": "Medium",
+        "source": "Indian_Italian_Home_Cookbook.pdf - Page 21",
+        "flavour": "Salty"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Tiramisu",
+        "ingredients": "6 egg yolks\n3/4 cup sugar\n500g mascarpone\n1.5 cups heavy cream, whipped\n2 cups strong espresso, cooled\n3 tbsp coffee liqueur, optional\n24 ladyfinger biscuits\nCocoa powder for dusting",
+        "steps": "1 Whisk egg yolks and sugar over a double boiler until pale and thickened, then cool slightly.\n2 Beat in mascarpone until smooth, then fold in whipped cream gently.\n3 Combine espresso and liqueur in a shallow dish. Quickly dip each ladyfinger and layer in a dish.\n4 Spread half the mascarpone mixture over the ladyfingers, repeat with a second layer."
+      },
+      "metadata": {
+        "page_number": 21,
+        "level_of_flavour": "Very High",
+        "source": "Indian_Italian_Home_Cookbook.pdf - Page 21",
+        "flavour": "Sweet"
+      }
+    }
+  ],
+  "chunks": [
+    {
+      "title": "Osso Buco",
+      "content": "4 veal shanks, tied\nFlour for dredging\n4 tbsp olive oil\n1 onion, 1 carrot, 1 celery stalk, diced\n3 cloves garlic, minced\n1 cup white wine\n400g canned crushed tomatoes\n1 cup beef or veal stock\n1 bay leaf\nZest of 1 lemon\n2 tbsp chopped parsley\nSalt and pepper\n\n1 Season shanks and dredge in flour. Sear in olive oil over high heat until browned on all sides, then set aside.\n2 In the same pot, saute onion, carrot, and celery until softened, add garlic.\n3 Deglaze with white wine, scraping up browned bits, and reduce by half.\n4 Return shanks to pot, add tomatoes, stock, and bay leaf. Cover and braise on low heat 2 hours until tender.\n5 Mix lemon zest with chopped parsley for gremolata. Sprinkle over shanks just before serving.",
+      "chunk_type": "recipe",
+      "page_start": 19,
+      "page_end": 19
+    },
+    {
+      "title": "Caprese Salad",
+      "content": "3 large ripe tomatoes, sliced\n250g fresh buffalo mozzarella, sliced\nFresh basil leaves\nExtra virgin olive oil\nBalsamic glaze\nFlaky salt and black pepper\n\n1 Arrange alternating slices of tomato and mozzarella on a platter.\n2 Tuck basil leaves between the slices.\n3 Drizzle generously with olive oil and balsamic glaze.\n4 Season with flaky salt and freshly cracked pepper. Serve immediately.",
+      "chunk_type": "recipe",
+      "page_start": 19,
+      "page_end": 20
+    },
+    {
+      "title": "Pesto Genovese",
+      "content": "2 cups fresh basil leaves\n1/3 cup pine nuts, lightly toasted\n2 cloves garlic\n2/3 cup extra virgin olive oil\n1/2 cup grated Parmesan\n1/4 cup grated Pecorino\nSalt to taste\n400g trofie or spaghetti, for serving\n\n1 Blanch basil leaves in boiling water for 10 seconds, then shock in ice water and pat dry (keeps pesto vibrant green).\n2 Pulse basil, pine nuts, and garlic in a food processor until finely chopped.\n3 With the processor running, drizzle in olive oil until a coarse paste forms.\n4 Fold in Parmesan, Pecorino, and salt by hand to keep the cheese from turning gummy.\n5 Toss with hot cooked pasta, loosening with a splash of pasta water if needed.",
+      "chunk_type": "recipe",
+      "page_start": 20,
+      "page_end": 20
+    },
+    {
+      "title": "Minestrone Soup",
+      "content": "3 tbsp olive oil\n1 onion, 2 carrots, 2 celery stalks, diced\n2 cloves garlic, minced\n400g canned diced tomatoes\n1.5L vegetable stock\n1 zucchini, diced\n1 cup green beans, chopped\n400g canned cannellini beans, drained\n1 cup small pasta (ditalini or similar)\nParmesan rind, optional\nFresh basil and Parmesan to serve\n\n1 Heat olive oil, saute onion, carrot, and celery until softened, about 8 minutes.\n2 Add garlic, cook 1 minute, then add tomatoes, stock, and Parmesan rind if using.\n3 Simmer 15 minutes, then add zucchini, green beans, and cannellini beans.\n4 Cook 10 minutes, add pasta, and cook until al dente, about 10 more minutes.\n5 Remove Parmesan rind, season to taste, and serve topped with basil and grated Parmesan.",
+      "chunk_type": "recipe",
+      "page_start": 21,
+      "page_end": 21
+    },
+    {
+      "title": "Tiramisu",
+      "content": "6 egg yolks\n3/4 cup sugar\n500g mascarpone\n1.5 cups heavy cream, whipped\n2 cups strong espresso, cooled\n3 tbsp coffee liqueur, optional\n24 ladyfinger biscuits\nCocoa powder for dusting\n\n1 Whisk egg yolks and sugar over a double boiler until pale and thickened, then cool slightly.\n2 Beat in mascarpone until smooth, then fold in whipped cream gently.\n3 Combine espresso and liqueur in a shallow dish. Quickly dip each ladyfinger and layer in a dish.\n4 Spread half the mascarpone mixture over the ladyfingers, repeat with a second layer.",
+      "chunk_type": "recipe",
+      "page_start": 21,
+      "page_end": 21
+    }
+  ]
+}

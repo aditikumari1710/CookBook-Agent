@@ -1,0 +1,524 @@
+{
+  "recipes": [
+    {
+      "data_chunks": {
+        "title": "Butter Chicken (Murgh Makhani)",
+        "ingredients": "500g boneless chicken thighs, cubed\n1 cup plain yogurt\n2 tbsp lemon juice\n2 tsp garam masala, divided\n2 tsp ground cumin\n1 tsp turmeric\n4 cloves garlic, minced\n1 tbsp ginger, grated\n4 tbsp butter\n1 onion, finely chopped\n400g canned tomato puree\n1 cup heavy cream\n1 tsp paprika\nSalt to taste\nFresh cilantro, chopped",
+        "steps": "1\nMix yogurt, lemon juice, 1 tsp garam masala, cumin, turmeric, half the garlic and ginger. Marinate chicken at least 1 hour, or overnight.\n2\nThread or pan-sear marinated chicken over high heat until charred at edges, about 6-8 minutes. Set aside.\n3\nMelt butter in a large pan, saute onion until golden, then add remaining garlic and ginger; cook 1 minute.\n4\nStir in tomato puree, paprika, remaining garam masala, and salt. Simmer 15 minutes until thickened.\n5\nBlend sauce until smooth if desired, return to pan, stir in cream and cooked chicken.\n6\nSimmer 10 minutes, garnish with cilantro, and serve with rice or naan."
+      },
+      "metadata": {
+        "page_number": 5,
+        "level_of_flavour": "Medium",
+        "source": "Indian_Italian_Home_Cookbook.pdf - Page 5",
+        "flavour": "Spicy"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Chana Masala",
+        "ingredients": "2 cans chickpeas, drained\n2 tbsp vegetable oil\n1 onion, finely chopped\n2 tomatoes, pureed",
+        "steps": ""
+      },
+      "metadata": {
+        "page_number": 5,
+        "level_of_flavour": "Medium",
+        "source": "Indian_Italian_Home_Cookbook.pdf - Page 5",
+        "flavour": "Spicy"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Chicken Biryani",
+        "ingredients": "600g chicken, bone-in pieces\n2 cups basmati rice, soaked 30 min\n1 cup yogurt\n2 onions, thinly sliced and fried crisp\n2 tsp biryani masala\n1 tsp turmeric\n1 tbsp ginger-garlic paste\n4 tbsp ghee\n1/2 cup mint leaves\n1/2 cup cilantro\nPinch of saffron soaked in 3 tbsp warm milk\n4 green cardamom, 2 bay leaves, 1 cinnamon stick\nSalt to taste",
+        "steps": "1. Marinate chicken with yogurt, biryani masala, turmeric, ginger-garlic paste, and salt for 1 hour.\n2. Par-boil rice with whole spices until 70% cooked; drain.\n3. In a heavy pot, cook marinated chicken in 2 tbsp ghee until nearly done, about 15 minutes.\n4. Layer half the rice over chicken, scatter half the fried onions, mint, and cilantro.\n5. Add remaining rice, top with saffron milk, remaining ghee, onions, and herbs.\n6. Cover tightly and cook on low heat (dum) for 25 minutes. Rest 10 minutes before fluffing and serving."
+      },
+      "metadata": {
+        "page_number": 7,
+        "level_of_flavour": "Medium",
+        "source": "Indian_Italian_Home_Cookbook.pdf - Page 7",
+        "flavour": "Spicy"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Dal Tadka",
+        "ingredients": "1 cup toor dal (split pigeon peas), rinsed\n1/4 tsp turmeric\n3 tbsp ghee\n1 tsp cumin seeds\n3 cloves garlic, sliced\n1 dried red chili\n1 tomato, chopped\n1 tsp red chili powder\nPinch of asafoetida (hing)\nSalt to taste\nFresh cilantro",
+        "steps": "1. Pressure cook dal with turmeric, salt, and 3 cups water until soft, about 15 minutes. Whisk smooth.\n2. Heat ghee in a small pan, crackle cumin seeds, add garlic and dried chili until golden.\n3. Add hing and tomato, cook until softened, then stir in chili powder.\n4. Pour tempering over the dal, simmer 5 minutes, and garnish with cilantro."
+      },
+      "metadata": {
+        "page_number": 8,
+        "level_of_flavour": "Medium",
+        "source": "Indian_Italian_Home_Cookbook.pdf - Page 8",
+        "flavour": "Spicy"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Aloo Gobi",
+        "ingredients": "2 potatoes, cubed\n1 small cauliflower, cut into florets\n3 tbsp oil\n1 tsp cumin seeds\n1 onion, chopped\n2 tomatoes, chopped\n1 tsp turmeric\n1 tsp coriander powder\n1/2 tsp chili powder\n1 tsp ginger, grated\nSalt to taste\nCilantro for garnish",
+        "steps": "1. Heat oil, crackle cumin seeds, saute onion and ginger until soft."
+      },
+      "metadata": {
+        "page_number": 8,
+        "level_of_flavour": "Medium",
+        "source": "Indian_Italian_Home_Cookbook.pdf - Page 8",
+        "flavour": "Spicy"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Tandoori Chicken",
+        "ingredients": "8 chicken drumsticks, skin scored\n1 cup yogurt\n2 tbsp lemon juice\n1 tbsp ginger-garlic paste\n2 tsp tandoori masala\n1 tsp paprika\n1/2 tsp turmeric\n1 tbsp mustard oil or vegetable oil\nSalt to taste",
+        "steps": "Whisk yogurt with lemon juice, ginger-garlic paste, all spices, oil, and salt.\nCoat chicken well and marinate at least 4 hours, ideally overnight.\nPreheat oven or grill to high heat (240C/460F).\nRoast or grill chicken, turning once, until charred and cooked through, about 25 minutes.\nRest 5 minutes, then serve with lemon wedges and sliced onions."
+      },
+      "metadata": {
+        "page_number": 9,
+        "level_of_flavour": "Medium",
+        "source": "Indian_Italian_Home_Cookbook.pdf - Page 9",
+        "flavour": "Spicy"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Vegetable Samosas",
+        "ingredients": "2 cups all-purpose flour\n4 tbsp oil, plus more for frying\n1/2 tsp ajwain (carom seeds)\n3 potatoes, boiled and mashed",
+        "steps": ""
+      },
+      "metadata": {
+        "page_number": 9,
+        "level_of_flavour": "Medium",
+        "source": "Indian_Italian_Home_Cookbook.pdf - Page 9",
+        "flavour": "Spicy"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Malai Kofta",
+        "ingredients": "2 potatoes, boiled and mashed\n150g paneer, grated\n2 tbsp cornflour\nOil for frying\n2 tomatoes, pureed\n1 onion, pureed\n2 tbsp cashew paste\n1 tsp garam masala\n1/2 tsp turmeric\n1/4 cup cream\n2 tbsp butter\nSalt to taste",
+        "steps": "1 Mix mashed potato, paneer, cornflour, and salt. Shape into small balls and deep-fry until golden. Drain.\n2 In a pan, melt butter, saute onion puree until golden, add tomato puree and cashew paste.\n3 Cook until the mixture thickens and oil separates, then add turmeric and garam masala.\n4 Add 1 cup water, simmer 10 minutes, then stir in cream.\n5 Add kofta balls just before serving to keep them from softening too much."
+      },
+      "metadata": {
+        "page_number": 11,
+        "level_of_flavour": "Medium",
+        "source": "Indian_Italian_Home_Cookbook.pdf - Page 11",
+        "flavour": "Spicy"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Vegetable Pulao",
+        "ingredients": "1.5 cups basmati rice, soaked 20 min\n2 tbsp ghee\n1 tsp cumin seeds\n1 bay leaf, 2 cloves, 1 cinnamon stick\n1 onion, sliced\n1 cup mixed vegetables (carrots, peas, beans)\n1 tsp ginger-garlic paste\n1/2 tsp garam masala\nSalt to taste",
+        "steps": "1 Heat ghee, crackle cumin and whole spices, saute onion until translucent.\n2 Add ginger-garlic paste and vegetables, saute 3 minutes.\n3 Add drained rice and garam masala, stir gently to coat.\n4 Add 2.5 cups water and salt, bring to a boil, then cover and simmer on low 15 minutes.\n5 Rest 5 minutes off heat, then fluff with a fork and serve."
+      },
+      "metadata": {
+        "page_number": 11,
+        "level_of_flavour": "Medium",
+        "source": "Indian_Italian_Home_Cookbook.pdf - Page 11",
+        "flavour": "Spicy"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Egg Curry",
+        "ingredients": "6 eggs, hard-boiled and peeled\n3 tbsp oil\n1 onion, finely chopped\n2 tomatoes, pureed\n1 tbsp ginger-garlic paste\n1 tsp turmeric\n1 tsp coriander powder\n1 tsp chili powder\n1/2 tsp garam masala\nSalt to taste\nCilantro for garnish",
+        "steps": "1 Lightly slit or prick the boiled eggs and shallow fry until golden spots appear. Set aside.\n2 Heat oil, saute onion until golden, add ginger-garlic paste and cook 1 minute.\n3 Stir in tomato puree and dry spices, cook until oil separates, about 8 minutes.\n4 Add 1 cup water, simmer 10 minutes, then add fried eggs and simmer 5 more minutes.\n5 Finish with garam masala and cilantro; serve with rice or roti."
+      },
+      "metadata": {
+        "page_number": 12,
+        "level_of_flavour": "Medium",
+        "source": "Indian_Italian_Home_Cookbook.pdf - Page 12",
+        "flavour": "Spicy"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Masala Dosa",
+        "ingredients": "3 cups dosa batter (rice and urad dal, fermented)\n3 potatoes, boiled and cubed\n2 tbsp oil\n1 tsp mustard seeds\n1 tsp urad dal\n1 onion, sliced\n1 green chili, chopped\n1/2 tsp turmeric\nA few curry leaves\nSalt to taste",
+        "steps": "1 For filling, heat oil, crackle mustard seeds and urad dal, add curry leaves, onion, and chili; saute until soft.\n2 Add turmeric and potatoes, mash lightly, season with salt, and cook 5 minutes.\n3 Heat a flat griddle, pour a ladle of batter and spread thin in a circle.\n4 Drizzle oil around edges, cook until golden and crisp underneath.\n5 Place a portion of potato filling on one side, fold dosa over, and serve with chutney and sambar."
+      },
+      "metadata": {
+        "page_number": 13,
+        "level_of_flavour": "Medium",
+        "source": "Indian_Italian_Home_Cookbook.pdf - Page 13",
+        "flavour": "Spicy"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Baingan Bharta",
+        "ingredients": "1 large eggplant\n3 tbsp oil\n1 onion, finely chopped\n2 tomatoes, chopped\n1 tbsp ginger-garlic paste\n1 green chili, chopped\n1 tsp cumin seeds\n1/2 tsp turmeric\n1 tsp coriander powder\nSalt to taste\nCilantro for garnish",
+        "steps": "1 Roast or grill the eggplant until the skin is charred and the flesh is soft.\n2 Peel the charred skin and mash the flesh.\n3 Heat oil, add cumin seeds, then onion, ginger-garlic paste, and chili; sauté until onion is translucent.\n4 Add tomatoes, turmeric, coriander powder, and salt; cook until tomatoes soften.\n5 Stir in the mashed eggplant and cook for 5 minutes.\n6 Garnish with cilantro and serve with roti or rice."
+      },
+      "metadata": {
+        "page_number": 13,
+        "level_of_flavour": "Medium",
+        "source": "Indian_Italian_Home_Cookbook.pdf - Page 13",
+        "flavour": "Spicy"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Masala Dosa",
+        "ingredients": "3 cups dosa batter (rice and urad dal, fermented)\n3 potatoes, boiled and cubed\n2 tbsp oil\n1 tsp mustard seeds\n1 tsp urad dal\n1 onion, sliced\n1 green chili, chopped\n1/2 tsp turmeric\nA few curry leaves\nSalt to taste",
+        "steps": "1 For filling, heat oil, crackle mustard seeds and urad dal, add curry leaves, onion, and chili; saute until soft.\n2 Add turmeric and potatoes, mash lightly, season with salt, and cook 5 minutes.\n3 Heat a flat griddle, pour a ladle of batter and spread thin in a circle.\n4 Drizzle oil around edges, cook until golden and crisp underneath.\n5 Place a portion of potato filling on one side, fold dosa over, and serve with chutney and sambar."
+      },
+      "metadata": {
+        "page_number": 13,
+        "level_of_flavour": "Medium",
+        "source": "Indian_Italian_Home_Cookbook.pdf - Page 13",
+        "flavour": "Spicy"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Baingan Bharta",
+        "ingredients": "1 large eggplant\n3 tbsp oil\n1 onion, finely chopped\n2 tomatoes, chopped\n1 tbsp ginger-garlic paste\n1 green chili, chopped\n1 tsp cumin seeds\n1/2 tsp turmeric\n1 tsp coriander powder\nSalt to taste\nCilantro for garnish",
+        "steps": "1 Char eggplant directly over a flame or under a broiler until skin blisters and flesh softens, about 15 minutes.\nCool, peel, and mash.\n2 Heat oil, crackle cumin, saute onion until golden, add ginger-garlic paste and chili.\n3 Add tomatoes and dry spices, cook until pulpy.\n4 Stir in mashed eggplant and salt, cook 8-10 minutes until well combined.\n5 Garnish with cilantro and serve with roti."
+      },
+      "metadata": {
+        "page_number": 13,
+        "level_of_flavour": "Medium",
+        "source": "Indian_Italian_Home_Cookbook.pdf - Page 13",
+        "flavour": "Spicy"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Gulab Jamun",
+        "ingredients": "1 cup milk powder\n3 tbsp all-purpose flour\n1/4 tsp baking soda\n2 tbsp ghee, melted\n2-3 tbsp milk\nOil or ghee for deep frying\n2 cups sugar\n2 cups water\n4 green cardamom pods, crushed\n1 tsp rose water",
+        "steps": "1 Make sugar syrup by simmering sugar, water, and cardamom for 10 minutes; keep warm.\n2 Mix milk powder, flour, and baking soda. Add ghee and enough milk to form a soft, smooth dough.\n3 Shape into smooth, crack‑free balls about the size of a walnut.\n4 Heat oil on medium‑low and fry balls slowly, stirring gently, until evenly deep brown, about 8 minutes.\n5 Drain and immediately soak in warm sugar syrup for at least 30 minutes before serving."
+      },
+      "metadata": {
+        "page_number": 14,
+        "level_of_flavour": "Medium",
+        "source": "Indian_Italian_Home_Cookbook.pdf - Page 14",
+        "flavour": "Sweet"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Spaghetti alla Carbonara",
+        "ingredients": "400g spaghetti\n150g guanciale or pancetta, diced\n4 large egg yolks, plus 1 whole egg\n100g Pecorino Romano, finely grated\nFreshly cracked black pepper\nSalt for pasta water",
+        "steps": "1. Bring a large pot of salted water to boil and cook spaghetti until al dente.\n2. Meanwhile, cook guanciale in a dry pan over medium heat until crisp and fat renders.\n3. Whisk egg yolks, whole egg, Pecorino, and plenty of black pepper in a bowl.\n4. Drain pasta, reserving 1 cup pasta water. Add hot pasta to the guanciale pan off heat.\n5. Quickly stir in the egg mixture, adding splashes of pasta water until glossy and creamy.\n6. Serve immediately with extra Pecorino and black pepper."
+      },
+      "metadata": {
+        "page_number": 16,
+        "level_of_flavour": "Medium",
+        "source": "Indian_Italian_Home_Cookbook.pdf - Page 16",
+        "flavour": "Salty"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Margherita Pizza",
+        "ingredients": "500g pizza flour (00 or bread flour)\n325ml warm water\n7g instant yeast\n10g salt\n1 tbsp olive oil\n200g crushed San Marzano tomatoes\n250g fresh mozzarella, torn\nFresh basil leaves\nExtra virgin olive oil",
+        "steps": "1. Mix flour, yeast, and salt. Add water and olive oil, knead 10 minutes until smooth and elastic.\n2. Cover and let rise until doubled, about 1.5 hours.\n3. Divide dough in two, shape into balls, and rest 20 minutes.\n4. Preheat oven with a pizza stone or steel to the highest setting, at least 250C/480F.\n5. Stretch dough into rounds, top with crushed tomatoes, torn mozzarella, and a drizzle of olive oil.\n6. Bake until crust is puffed and spotted with char, 6-10 minutes. Finish with fresh basil."
+      },
+      "metadata": {
+        "page_number": 16,
+        "level_of_flavour": "Medium",
+        "source": "Indian_Italian_Home_Cookbook.pdf - Page 16",
+        "flavour": "Sweet"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Chicken Parmigiana",
+        "ingredients": "4 boneless chicken breasts, pounded thin\n1 cup flour\n2 eggs, beaten\n1.5 cups breadcrumbs\n1/2 cup grated Parmesan\n3 cups marinara sauce\n250g mozzarella, sliced\nOlive oil for frying\nFresh basil\nSalt and pepper",
+        "steps": "1. Season chicken with salt and pepper. Dredge in flour, then egg, then breadcrumbs mixed with Parmesan.\n2. Pan-fry in olive oil over medium heat until golden on both sides, about 3 minutes per side.\n3. Spread a layer of marinara in a baking dish, place chicken on top, cover with more sauce and mozzarella.\n4. Bake at 200C/400F until cheese is melted and bubbling, about 15 minutes.\n5. Garnish with fresh basil and serve with pasta or a green salad."
+      },
+      "metadata": {
+        "page_number": 17,
+        "level_of_flavour": "Medium",
+        "source": "Indian_Italian_Home_Cookbook.pdf - Page 17",
+        "flavour": "Salty"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Risotto alla Milanese",
+        "ingredients": "320g Arborio rice\n1.2L chicken or vegetable stock, warm\n1 small onion, finely chopped",
+        "steps": ""
+      },
+      "metadata": {
+        "page_number": 17,
+        "level_of_flavour": "Medium",
+        "source": "Indian_Italian_Home_Cookbook.pdf - Page 17",
+        "flavour": "Salty"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Osso Buco",
+        "ingredients": "4 veal shanks, tied\nFlour for dredging\n4 tbsp olive oil\n1 onion, 1 carrot, 1 celery stalk, diced\n3 cloves garlic, minced\n1 cup white wine\n400g canned crushed tomatoes\n1 cup beef or veal stock\n1 bay leaf\nZest of 1 lemon\n2 tbsp chopped parsley\nSalt and pepper",
+        "steps": "1 Season shanks and dredge in flour. Sear in olive oil over high heat until browned on all sides, then set aside.\n2 In the same pot, saute onion, carrot, and celery until softened, add garlic.\n3 Deglaze with white wine, scraping up browned bits, and reduce by half.\n4 Return shanks to pot, add tomatoes, stock, and bay leaf. Cover and braise on low heat 2 hours until tender.\n5 Mix lemon zest with chopped parsley for gremolata. Sprinkle over shanks just before serving."
+      },
+      "metadata": {
+        "page_number": 19,
+        "level_of_flavour": "Medium",
+        "source": "Indian_Italian_Home_Cookbook.pdf - Page 19",
+        "flavour": "Salty"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Caprese Salad",
+        "ingredients": "3 large ripe tomatoes, sliced\n250g fresh buffalo mozzarella, sliced\nFresh basil leaves\nExtra virgin olive oil\nBalsamic glaze\nFlaky salt and black pepper",
+        "steps": "1 Arrange alternating slices of tomato and mozzarella on a platter.\n2 Tuck basil leaves between the slices.\n3 Drizzle generously with olive oil and balsamic glaze.\n4 Season with flaky salt and freshly cracked pepper. Serve immediately."
+      },
+      "metadata": {
+        "page_number": 19,
+        "level_of_flavour": "Low",
+        "source": "Indian_Italian_Home_Cookbook.pdf - Page 19",
+        "flavour": "Sweet"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Pesto Genovese",
+        "ingredients": "2 cups fresh basil leaves\n1/3 cup pine nuts, lightly toasted\n2 cloves garlic\n2/3 cup extra virgin olive oil\n1/2 cup grated Parmesan\n1/4 cup grated Pecorino\nSalt to taste\n400g trofie or spaghetti, for serving",
+        "steps": "1 Blanch basil leaves in boiling water for 10 seconds, then shock in ice water and pat dry (keeps pesto vibrant green).\n2 Pulse basil, pine nuts, and garlic in a food processor until finely chopped.\n3 With the processor running, drizzle in olive oil until a coarse paste forms.\n4 Fold in Parmesan, Pecorino, and salt by hand to keep the cheese from turning gummy.\n5 Toss with hot cooked pasta, loosening with a splash of pasta water if needed."
+      },
+      "metadata": {
+        "page_number": 20,
+        "level_of_flavour": "Medium",
+        "source": "Indian_Italian_Home_Cookbook.pdf - Page 20",
+        "flavour": "Sweet"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Minestrone Soup",
+        "ingredients": "3 tbsp olive oil\n1 onion, 2 carrots, 2 celery stalks, diced\n2 cloves garlic, minced\n400g canned diced tomatoes\n1.5L vegetable stock\n1 zucchini, diced\n1 cup green beans, chopped\n400g canned cannellini beans, drained\n1 cup small pasta (ditalini or similar)\nParmesan rind, optional\nFresh basil and Parmesan to serve",
+        "steps": "1 Heat olive oil, saute onion, carrot, and celery until softened, about 8 minutes.\n2 Add garlic, cook 1 minute, then add tomatoes, stock, and Parmesan rind if using.\n3 Simmer 15 minutes, then add zucchini, green beans, and cannellini beans.\n4 Cook 10 minutes, add pasta, and cook until al dente, about 10 more minutes.\n5 Remove Parmesan rind, season to taste, and serve topped with basil and grated Parmesan."
+      },
+      "metadata": {
+        "page_number": 21,
+        "level_of_flavour": "Medium",
+        "source": "Indian_Italian_Home_Cookbook.pdf - Page 21",
+        "flavour": "Salty"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Tiramisu",
+        "ingredients": "6 egg yolks\n3/4 cup sugar\n500g mascarpone\n1.5 cups heavy cream, whipped\n2 cups strong espresso, cooled\n3 tbsp coffee liqueur, optional\n24 ladyfinger biscuits\nCocoa powder for dusting",
+        "steps": "1 Whisk egg yolks and sugar over a double boiler until pale and thickened, then cool slightly.\n2 Beat in mascarpone until smooth, then fold in whipped cream gently.\n3 Combine espresso and liqueur in a shallow dish. Quickly dip each ladyfinger and layer in a dish.\n4 Spread half the mascarpone mixture over the ladyfingers, repeat with a second layer."
+      },
+      "metadata": {
+        "page_number": 21,
+        "level_of_flavour": "Very High",
+        "source": "Indian_Italian_Home_Cookbook.pdf - Page 21",
+        "flavour": "Sweet"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Pasta with Parmesan",
+        "ingredients": "Butter, pasta, pasta water, Parmesan, black pepper",
+        "steps": "Melt butter in a large pan over low heat. Add drained pasta to the pan along with a splash of pasta water and toss. Gradually add Parmesan while tossing continuously, adding more pasta water as needed until glossy and creamy. Season with black pepper and serve immediately with extra Parmesan."
+      },
+      "metadata": {
+        "page_number": 23,
+        "level_of_flavour": "Low",
+        "source": "Indian_Italian_Home_Cookbook.pdf - Page 23",
+        "flavour": "Salty"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Caponata",
+        "ingredients": "2 eggplants, cubed\nOlive oil for frying\n1 onion, chopped\n2 celery stalks, chopped\n400g canned diced tomatoes\n1/4 cup green olives, pitted and chopped\n2 tbsp capers\n3 tbsp red wine vinegar\n1 tbsp sugar\n2 tbsp pine nuts, toasted\nFresh basil, torn\nSalt to taste",
+        "steps": "1. Salt eggplant cubes and let drain 20 minutes, then pat dry and fry in olive oil until golden. Set aside.\n2. In the same pan, saute onion and celery until softened.\n3. Add tomatoes, olives, and capers, simmer 10 minutes.\n4. Stir in vinegar and sugar, cook 5 minutes until balanced and slightly syrupy.\n5. Fold in fried eggplant and pine nuts, cook 2 more minutes.\n6. Cool to room temperature, garnish with basil, and serve as a starter or side."
+      },
+      "metadata": {
+        "page_number": 23,
+        "level_of_flavour": "Medium",
+        "source": "Indian_Italian_Home_Cookbook.pdf - Page 23",
+        "flavour": "Sour"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Panna Cotta",
+        "ingredients": "2.5 cups heavy cream\n1/2 cup whole milk\n1/2 cup sugar\n1 vanilla bean or 2 tsp vanilla extract\n2.5 tsp powdered gelatin\n3 tbsp cold water\nFresh berries and berry coulis, to serve",
+        "steps": "1. Sprinkle gelatin over cold water in a small bowl and let bloom 5 minutes.\n2. Heat cream, milk, sugar, and vanilla in a saucepan until just below a simmer, stirring to dissolve sugar.\n3. Remove from heat, whisk in bloomed gelatin until fully dissolved.\n4. Strain into serving glasses or molds and chill at least 4 hours until set.\n5. Serve chilled, topped with fresh berries and a drizzle of berry coulis."
+      },
+      "metadata": {
+        "page_number": 24,
+        "level_of_flavour": "Low",
+        "source": "Indian_Italian_Home_Cookbook.pdf - Page 24",
+        "flavour": "Sweet"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Focaccia Genovese",
+        "ingredients": "500g bread flour\n350ml warm water\n7g instant yeast\n10g salt\n6 tbsp olive oil, divided\nFlaky sea salt for topping\nFresh rosemary, optional",
+        "steps": "1. Mix flour, yeast, and salt. Add water and 2 tbsp olive oil, mix into a shaggy, wet dough.\n2. Knead briefly, then cover and let rise until doubled, about 1.5 hours.\n3. Oil a baking pan generously, transfer dough, and stretch to fit. Let rest 30 minutes.\n4. Dimple the dough all over with oiled fingers, drizzle with remaining olive oil, and sprinkle with sea salt and rosemary.\n5. Bake at 220C/425F for 20-25 minutes until deep golden. Cool slightly before slicing."
+      },
+      "metadata": {
+        "page_number": 24,
+        "level_of_flavour": "Medium",
+        "source": "Indian_Italian_Home_Cookbook.pdf - Page 24",
+        "flavour": "Salty"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Vegetable Poha",
+        "ingredients": "2 cups thick poha (flattened rice)\n1 small onion, finely chopped\n1 small potato, diced (optional)\n2 tbsp peas\n1 green chilli, sliced (optional)\n1/2 tsp mustard seeds\n8–10 curry leaves\n1/4 tsp turmeric\n1 tbsp oil\n1 tbsp lemon juice\nSalt to taste\n2 tbsp chopped coriander\n2 tbsp roasted peanuts (optional)",
+        "steps": "1. Rinse the poha briefly in a sieve, drain, and let it soften for 5 minutes. Fluff gently with a fork.\n2. Heat oil in a pan. Add mustard seeds; when they pop, add curry leaves, onion, chilli, and potato if using.\n3. Cook until the onion softens and the potato is nearly tender. Add peas, turmeric, and salt; cook for 2 minutes.\n4. Fold in the poha and mix gently over low heat for 2–3 minutes. Sprinkle a little water if it seems dry.\n5. Turn off the heat. Add lemon juice and coriander. Top with peanuts and serve warm."
+      },
+      "metadata": {
+        "page_number": 3,
+        "level_of_flavour": "Medium",
+        "source": "sample_book_1_indian_home_cooking.pdf - Page 3",
+        "flavour": "Sour"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Vegetable Poha",
+        "ingredients": "2 cups thick poha (flattened rice)\n1 small onion, finely chopped\n1 small potato, diced (optional)\n2 tbsp peas\n1 green chilli, sliced (optional)\n1/2 tsp mustard seeds\n8–10 curry leaves\n1/4 tsp turmeric\n1 tbsp oil\n1 tbsp lemon juice\nSalt to taste\n2 tbsp chopped coriander\n2 tbsp roasted peanuts (optional)",
+        "steps": "1. Rinse the poha briefly in a sieve, drain, and let it soften for 5 minutes. Fluff gently with a fork.\n2. Heat oil in a pan. Add mustard seeds; when they pop, add curry leaves, onion, chilli, and potato if using.\n3. Cook until the onion softens and the potato is nearly tender. Add peas, turmeric, and salt; cook for 2 minutes.\n4. Fold in the poha and mix gently over low heat for 2–3 minutes. Sprinkle a little water if it seems dry.\n5. Turn off the heat. Add lemon juice and coriander. Top with peanuts and serve warm."
+      },
+      "metadata": {
+        "page_number": 3,
+        "level_of_flavour": "Low",
+        "source": "sample_book_1_indian_home_cooking.pdf - Page 3",
+        "flavour": "Sour"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Moong Dal Khichdi",
+        "ingredients": "1/2 cup rice\n1/2 cup split yellow moong dal\n1 small carrot, diced\n1/4 tsp turmeric\n1/2 tsp cumin seeds\n1 tsp ghee or oil\n4 cups water (adjust for texture)\nSalt to taste\n1/2 tsp grated ginger (optional)",
+        "steps": "1. Rinse rice and dal together until the water is mostly clear. Drain.\n2. Heat ghee or oil in a pressure cooker. Add cumin and ginger, if using, and stir briefly.\n3. Add carrot, rice, dal, turmeric, salt, and water. Stir to combine.\n4. Pressure-cook for about 3 whistles, then allow pressure to release naturally. Timing varies by cooker.\n5. Stir until creamy. Add hot water if you prefer a softer consistency, then serve warm."
+      },
+      "metadata": {
+        "page_number": 4,
+        "level_of_flavour": "Low",
+        "source": "sample_book_1_indian_home_cooking.pdf - Page 4",
+        "flavour": "Sweet"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Tomato Paneer Curry",
+        "ingredients": "250 g paneer, cubed\n3 medium tomatoes, chopped\n1 medium onion, chopped\n1 tsp ginger-garlic paste\n1 tbsp oil\n1/2 tsp cumin seeds\n1/2 tsp coriander powder\n1/4 tsp turmeric\n1/2 tsp garam masala\n1/3 cup water\n2 tbsp cream or yogurt (optional)\nSalt and chilli powder to taste\nChopped coriander to garnish",
+        "steps": "1. Heat oil in a pan. Add cumin, then onion; cook until golden and soft.\n2. Add ginger-garlic paste and cook for 30 seconds. Add tomatoes, turmeric, coriander powder, salt, and chilli powder.\n3. Cook until tomatoes break down and the mixture thickens, about 7–9 minutes. Add a splash of water if needed.\n4. Blend the sauce for a smooth texture, if desired, then return it to the pan.\n5. Add water and paneer. Simmer gently for 5–6 minutes. Stir in cream or yogurt off the heat, if using, and finish with garam masala and coriander."
+      },
+      "metadata": {
+        "page_number": 5,
+        "level_of_flavour": "Medium",
+        "source": "sample_book_1_indian_home_cooking.pdf - Page 5",
+        "flavour": "Sour"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Cucumber Raita",
+        "ingredients": "• 1 cup plain yogurt, whisked\n• 1/2 cucumber, grated\n• 1/4 tsp roasted cumin powder\n• A pinch of black salt or regular salt\n• 1 tbsp chopped coriander or mint",
+        "steps": "1. Grate the cucumber and gently squeeze out excess liquid if very watery.\n2. Whisk the yogurt until smooth. Stir in cucumber, cumin powder, salt, and herbs.\n3. Chill for 10 minutes if desired. Stir once before serving."
+      },
+      "metadata": {
+        "page_number": 7,
+        "level_of_flavour": "Low",
+        "source": "sample_book_1_indian_home_cooking.pdf - Page 7",
+        "flavour": "Sour"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Masala Omelette",
+        "ingredients": "2 eggs\n2 tbsp finely chopped onion\n1 tbsp chopped tomato\n1 tbsp chopped coriander\n1 green chilli, finely chopped (optional)\nA pinch of turmeric\nSalt and pepper to taste\n1 tsp oil",
+        "steps": "1. Beat the eggs in a bowl with salt, pepper, and turmeric.\n2. Mix in onion, tomato, coriander, and chilli if using.\n3. Heat oil in a non-stick pan over medium heat. Pour in the egg mixture.\n4. Cook until the edges set, fold the omelette, and cook until the centre is fully set.\n5. Serve hot with toast or roti."
+      },
+      "metadata": {
+        "page_number": 8,
+        "level_of_flavour": "Medium",
+        "source": "sample_book_1_indian_home_cooking.pdf - Page 8",
+        "flavour": "Spicy"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Tomato Basil Pasta",
+        "ingredients": "Ingredients\n180 g pasta\n2 tbsp olive oil\n3 garlic cloves, thinly sliced\n300 g ripe tomatoes, chopped (or canned tomatoes)\n1/2 tsp dried oregano\nA small handful of fresh basil\nSalt and black pepper to taste\n2 tbsp grated Parmesan (optional)",
+        "steps": "Method\n1. Bring a pot of salted water to a boil. Cook pasta according to the packet directions; reserve 1/2 cup pasta water before draining.\n2. Warm olive oil in a pan over medium-low heat. Add garlic and cook gently until fragrant, not browned.\n3. Add tomatoes, oregano, salt, and pepper. Simmer for 8–10 minutes until saucy.\n4. Add drained pasta and a splash of pasta water. Toss for 1–2 minutes so the sauce coats the pasta.\n5. Tear basil over the pasta and serve with Parmesan if desired."
+      },
+      "metadata": {
+        "page_number": 3,
+        "level_of_flavour": "Medium",
+        "source": "sample_book_2_simple_italian_cooking.pdf - Page 3",
+        "flavour": "Sour"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Caprese-Inspired Salad",
+        "ingredients": "• 2 ripe tomatoes, sliced\n• 150 g fresh mozzarella, sliced\n• A handful of fresh basil leaves\n• 1 tbsp extra-virgin olive oil\n• 1 tsp balsamic vinegar or glaze (optional)\n• Flaky salt and black pepper",
+        "steps": "1. Arrange tomato and mozzarella slices on a plate, alternating them.\n2. Tuck basil leaves between the slices.\n3. Drizzle with olive oil and balsamic vinegar, if using.\n4. Season lightly with salt and pepper and serve immediately."
+      },
+      "metadata": {
+        "page_number": 5,
+        "level_of_flavour": "Medium",
+        "source": "sample_book_2_simple_italian_cooking.pdf - Page 5",
+        "flavour": "Salty"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Garlic and Lemon Roast Vegetables",
+        "ingredients": "• 1 zucchini, cut into chunks\n• 1 red bell pepper, chopped\n• 1 small red onion, cut into wedges\n• 200 g cherry tomatoes\n• 2 tbsp olive oil\n• 2 garlic cloves, minced\n• 1 tsp dried Italian herbs\n• 1 tbsp lemon juice\n• Salt and black pepper to taste",
+        "steps": "1. Heat the oven to 220°C (200°C fan). Line a baking tray if desired.\n2. Place zucchini, pepper, onion, and tomatoes on the tray. Add olive oil, garlic, herbs, salt, and pepper; toss well.\n3. Spread vegetables in a single layer so they roast rather than steam.\n4. Roast for 25–35 minutes, turning once, until tender with browned edges.\n5. Finish with lemon juice and serve as a side dish or toss with cooked pasta."
+      },
+      "metadata": {
+        "page_number": 6,
+        "level_of_flavour": "Medium",
+        "source": "sample_book_2_simple_italian_cooking.pdf - Page 6",
+        "flavour": "Sour"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Spinach and Ricotta Toast",
+        "ingredients": "• 2 thick slices rustic bread\n• 1 cup fresh spinach\n• 1/2 cup ricotta\n• 1 small garlic clove, halved\n• 1 tsp olive oil\n• A pinch of nutmeg (optional)\n• Salt and black pepper",
+        "steps": "1. Toast the bread until crisp at the edges.\n2. Heat olive oil in a pan and wilt the spinach for 1–2 minutes. Season lightly.\n3. Mix ricotta with salt, pepper, and nutmeg if using.\n4. Rub the cut garlic over the warm toast, then spread ricotta on top.\n5. Add the spinach and serve immediately."
+      },
+      "metadata": {
+        "page_number": 7,
+        "level_of_flavour": "Medium",
+        "source": "sample_book_2_simple_italian_cooking.pdf - Page 7",
+        "flavour": "Salty"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Spinach and Ricotta Toast",
+        "ingredients": "• 2 thick slices rustic bread\n• 1 cup fresh spinach\n• 1/2 cup ricotta\n• 1 small garlic clove, halved\n• 1 tsp olive oil\n• A pinch of nutmeg (optional)\n• Salt and black pepper",
+        "steps": "1. Toast the bread until crisp at the edges.\n2. Heat olive oil in a pan and wilt the spinach for 1–2 minutes. Season lightly.\n3. Mix ricotta with salt, pepper, and nutmeg if using.\n4. Rub the cut garlic over the warm toast, then spread ricotta on top.\n5. Add the spinach and serve immediately."
+      },
+      "metadata": {
+        "page_number": 7,
+        "level_of_flavour": "Medium",
+        "source": "sample_book_2_simple_italian_cooking.pdf - Page 7",
+        "flavour": "Salty"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "No-Bake Cocoa Mascarpone Cups",
+        "ingredients": "• 100 g mascarpone\n• 1/2 cup plain Greek yogurt\n• 1–2 tbsp honey or sugar, to taste\n• 1 tbsp unsweetened cocoa powder, plus extra to dust\n• 1/2 tsp vanilla extract\n• 2 plain biscuits, crumbled (optional)",
+        "steps": "1. Whisk mascarpone, yogurt, honey or sugar, and vanilla until smooth.\n2. Spoon the mixture into two small glasses. Add a little crumbled biscuit between layers if using.\n3. Dust the tops with cocoa powder.\n4. Chill for at least 30 minutes for a firmer texture, then serve cold."
+      },
+      "metadata": {
+        "page_number": 8,
+        "level_of_flavour": "Medium",
+        "source": "sample_book_2_simple_italian_cooking.pdf - Page 8",
+        "flavour": "Sweet"
+      }
+    }
+  ]
+}

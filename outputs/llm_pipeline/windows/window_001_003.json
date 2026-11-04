@@ -1,0 +1,12 @@
+{
+  "recipes": [],
+  "chunks": [
+    {
+      "title": "Contents",
+      "content": "Indian\nButter Chicken (Murgh Makhani)\nChana Masala\nPalak Paneer\nChicken Biryani\nDal Tadka\nAloo Gobi\nTandoori Chicken\nVegetable Samosas\nRogan Josh\nMalai Kofta\nVegetable Pulao\nEgg Curry\nMasala Dosa\nBaingan Bharta\nGulab Jamun\nItalian\nSpaghetti alla Carbonara\nMargherita Pizza\nChicken Parmigiana\nRisotto alla Milanese\nLasagna alla Bolognese\nOsso Buco\nCaprese Salad\nPesto Genovese\nMinestrone Soup\nTiramisu\nEggplant Parmigiana\nFettuccine Alfredo\nCaponata\nPanna Cotta\nFocaccia Genovese",
+      "chunk_type": "other",
+      "page_start": 2,
+      "page_end": 2
+    }
+  ]
+}

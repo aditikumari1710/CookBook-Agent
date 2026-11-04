@@ -1,0 +1,87 @@
+{
+  "recipes": [
+    {
+      "data_chunks": {
+        "title": "Caponata",
+        "ingredients": "2 eggplants, cubed\nOlive oil for frying\n1 onion, chopped\n2 celery stalks, chopped\n400g canned diced tomatoes\n1/4 cup green olives, pitted and chopped\n2 tbsp capers\n3 tbsp red wine vinegar\n1 tbsp sugar\n2 tbsp pine nuts, toasted\nFresh basil, torn\nSalt to taste",
+        "steps": "Salt eggplant cubes and let drain 20 minutes, then pat dry and fry in olive oil until golden. Set aside.\nIn the same pan, saute onion and celery until softened.\nAdd tomatoes, olives, and capers, simmer 10 minutes.\nStir in vinegar and sugar, cook 5 minutes until balanced and slightly syrupy.\nFold in fried eggplant and pine nuts, cook 2 more minutes.\nCool to room temperature, garnish with basil, and serve as a starter or side."
+      },
+      "metadata": {
+        "page_number": 23,
+        "level_of_flavour": "Medium",
+        "source": "Cookbook - Page 23",
+        "flavour": "Sweet"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Panna Cotta",
+        "ingredients": "2.5 cups heavy cream\n1/2 cup whole milk\n1/2 cup sugar\n1 vanilla bean or 2 tsp vanilla extract\n2.5 tsp powdered gelatin\n3 tbsp cold water\nFresh berries and berry coulis, to serve",
+        "steps": "1 Sprinkle gelatin over cold water in a small bowl and let bloom 5 minutes.\n2 Heat cream, milk, sugar, and vanilla in a saucepan until just below a simmer, stirring to dissolve sugar.\n3 Remove from heat, whisk in bloomed gelatin until fully dissolved.\n4 Strain into serving glasses or molds and chill at least 4 hours until set.\n5 Serve chilled, topped with fresh berries and a drizzle of berry coulis."
+      },
+      "metadata": {
+        "page_number": 24,
+        "level_of_flavour": "Medium",
+        "source": "Cookbook - Page 24",
+        "flavour": "Sweet"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Focaccia Genovese",
+        "ingredients": "500g bread flour\n350ml warm water\n7g instant yeast\n10g salt\n6 tbsp olive oil, divided\nFlaky sea salt for topping\nFresh rosemary, optional",
+        "steps": "1 Mix flour, yeast, and salt. Add water and 2 tbsp olive oil, mix into a shaggy, wet dough.\n2 Knead briefly, then cover and let rise until doubled, about 1.5 hours.\n3 Oil a baking pan generously, transfer dough, and stretch to fit. Let rest 30 minutes.\n4 Dimple the dough all over with oiled fingers, drizzle with remaining olive oil, and sprinkle with sea salt and rosemary.\n5 Bake at 220C/425F for 20-25 minutes until deep golden. Cool slightly before slicing."
+      },
+      "metadata": {
+        "page_number": 24,
+        "level_of_flavour": "Medium",
+        "source": "Cookbook - Page 24",
+        "flavour": "Salty"
+      }
+    }
+  ],
+  "chunks": [
+    {
+      "title": "Caponata Ingredients",
+      "content": "2 eggplants, cubed\nOlive oil for frying\n1 onion, chopped\n2 celery stalks, chopped\n400g canned diced tomatoes\n1/4 cup green olives, pitted and chopped\n2 tbsp capers\n3 tbsp red wine vinegar\n1 tbsp sugar\n2 tbsp pine nuts, toasted\nFresh basil, torn\nSalt to taste",
+      "chunk_type": "ingredients",
+      "page_start": 23,
+      "page_end": 23
+    },
+    {
+      "title": "Caponata Steps",
+      "content": "Salt eggplant cubes and let drain 20 minutes, then pat dry and fry in olive oil until golden. Set aside.\nIn the same pan, saute onion and celery until softened.\nAdd tomatoes, olives, and capers, simmer 10 minutes.\nStir in vinegar and sugar, cook 5 minutes until balanced and slightly syrupy.\nFold in fried eggplant and pine nuts, cook 2 more minutes.\nCool to room temperature, garnish with basil, and serve as a starter or side.",
+      "chunk_type": "steps",
+      "page_start": 23,
+      "page_end": 23
+    },
+    {
+      "title": "Panna Cotta Ingredients",
+      "content": "2.5 cups heavy cream\n1/2 cup whole milk\n1/2 cup sugar\n1 vanilla bean or 2 tsp vanilla extract\n2.5 tsp powdered gelatin\n3 tbsp cold water\nFresh berries and berry coulis, to serve",
+      "chunk_type": "ingredients",
+      "page_start": 24,
+      "page_end": 24
+    },
+    {
+      "title": "Panna Cotta Steps",
+      "content": "1 Sprinkle gelatin over cold water in a small bowl and let bloom 5 minutes.\n2 Heat cream, milk, sugar, and vanilla in a saucepan until just below a simmer, stirring to dissolve sugar.\n3 Remove from heat, whisk in bloomed gelatin until fully dissolved.\n4 Strain into serving glasses or molds and chill at least 4 hours until set.\n5 Serve chilled, topped with fresh berries and a drizzle of berry coulis.",
+      "chunk_type": "steps",
+      "page_start": 24,
+      "page_end": 24
+    },
+    {
+      "title": "Focaccia Genovese Ingredients",
+      "content": "500g bread flour\n350ml warm water\n7g instant yeast\n10g salt\n6 tbsp olive oil, divided\nFlaky sea salt for topping\nFresh rosemary, optional",
+      "chunk_type": "ingredients",
+      "page_start": 24,
+      "page_end": 24
+    },
+    {
+      "title": "Focaccia Genovese Steps",
+      "content": "1 Mix flour, yeast, and salt. Add water and 2 tbsp olive oil, mix into a shaggy, wet dough.\n2 Knead briefly, then cover and let rise until doubled, about 1.5 hours.\n3 Oil a baking pan generously, transfer dough, and stretch to fit. Let rest 30 minutes.\n4 Dimple the dough all over with oiled fingers, drizzle with remaining olive oil, and sprinkle with sea salt and rosemary.\n5 Bake at 220C/425F for 20-25 minutes until deep golden. Cool slightly before slicing.",
+      "chunk_type": "steps",
+      "page_start": 24,
+      "page_end": 24
+    }
+  ]
+}

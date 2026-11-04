@@ -1,0 +1,141 @@
+{
+  "recipes": [
+    {
+      "data_chunks": {
+        "title": "Chicken Parmigiana",
+        "ingredients": "4 boneless chicken breasts, pounded thin\n1 cup flour\n2 eggs, beaten\n1.5 cups breadcrumbs\n1/2 cup grated Parmesan\n3 cups marinara sauce\n250g mozzarella, sliced\nOlive oil for frying\nFresh basil\nSalt and pepper",
+        "steps": "Season chicken with salt and pepper. Dredge in flour, then egg, then breadcrumbs mixed with Parmesan.\nPan-fry in olive oil over medium heat until golden on both sides, about 3 minutes per side.\nSpread a layer of marinara in a baking dish, place chicken on top, cover with more sauce and mozzarella.\nBake at 200C/400F until cheese is melted and bubbling, about 15 minutes.\nGarnish with fresh basil and serve with pasta or a green salad."
+      },
+      "metadata": {
+        "page_number": 17,
+        "level_of_flavour": "Medium",
+        "source": "Cookbook - Page 17",
+        "flavour": "Salty"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Risotto alla Milanese",
+        "ingredients": "320g Arborio rice\n1.2L chicken or vegetable stock, warm\n1 small onion, finely chopped\n100ml dry white wine\nPinch of saffron threads\n60g butter, divided\n50g grated Parmesan\n2 tbsp olive oil\nSalt to taste",
+        "steps": "Warm stock in a pot and keep it at a low simmer. Steep saffron in a few tablespoons of hot stock.\nHeat olive oil and half the butter, saute onion until translucent.\nAdd rice, toast 2 minutes until edges turn translucent, then deglaze with white wine.\nAdd warm stock one ladle at a time, stirring frequently, waiting for each addition to absorb.\nAfter about 18 minutes, stir in saffron stock, then remove from heat.\nBeat in remaining butter and Parmesan vigorously for a creamy finish. Season and serve immediately."
+      },
+      "metadata": {
+        "page_number": 17,
+        "level_of_flavour": "Medium",
+        "source": "Cookbook - Page 17",
+        "flavour": "Salty"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Lasagna alla Bolognese",
+        "ingredients": "12 lasagna sheets, fresh or dried\n500g ground beef\n150g pancetta, diced\n1 onion, 1 carrot, 1 celery stalk, finely chopped\n400g canned crushed tomatoes\n1/2 cup red wine\n60g butter\n60g flour\n600ml milk\nNutmeg, salt, and pepper\n100g grated Parmesan",
+        "steps": "Cook pancetta until crisp, add chopped vegetables and cook until softened, about 8 minutes.\nAdd ground beef, brown well, then deglaze with red wine and reduce.\nStir in crushed tomatoes, season, and simmer uncovered 1 hour, stirring occasionally.\nFor bechamel, melt butter, whisk in flour, cook 2 minutes, then gradually whisk in milk until thickened. Season with nutmeg.\nLayer pasta sheets, meat sauce, and bechamel in a baking dish, finishing with bechamel and Parmesan.\nBake at 190C/375F for 35-40 minutes until golden and bubbling. Rest 10 minutes before slicing."
+      },
+      "metadata": {
+        "page_number": 18,
+        "level_of_flavour": "Medium",
+        "source": "Cookbook - Page 18",
+        "flavour": "Salty"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Osso Buco",
+        "ingredients": "4 veal shanks, tied\nFlour for dredging\n4 tbsp olive oil\n1 onion, 1 carrot, 1 celery stalk, diced\n3 cloves garlic, minced\n1 cup white wine\n400g canned crushed tomatoes\n1 cup beef or veal stock\n1 bay leaf\nZest of 1 lemon\n2 tbsp chopped parsley\nSalt and pepper",
+        "steps": "Season shanks and dredge in flour. Sear in olive oil over high heat until browned on all sides, then set aside.\nIn the same pot, saute onion, carrot, and celery until softened, add garlic.\nDeglaze with white wine, scraping up browned bits, and reduce by half.\nReturn shanks to pot, add tomatoes, stock, and bay leaf. Cover and braise on low heat 2 hours until tender.\nMix lemon zest with chopped parsley for gremolata. Sprinkle over shanks just before serving."
+      },
+      "metadata": {
+        "page_number": 19,
+        "level_of_flavour": "Medium",
+        "source": "Cookbook - Page 19",
+        "flavour": "Salty"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Caprese Salad",
+        "ingredients": "3 large ripe tomatoes, sliced\n250g fresh buffalo mozzarella, sliced\nFresh basil leaves\nExtra virgin olive oil",
+        "steps": ""
+      },
+      "metadata": {
+        "page_number": 19,
+        "level_of_flavour": "Medium",
+        "source": "Cookbook - Page 19",
+        "flavour": "Salty"
+      }
+    }
+  ],
+  "chunks": [
+    {
+      "title": "Chicken Parmigiana",
+      "content": "4 boneless chicken breasts, pounded thin\n1 cup flour\n2 eggs, beaten\n1.5 cups breadcrumbs\n1/2 cup grated Parmesan\n3 cups marinara sauce\n250g mozzarella, sliced\nOlive oil for frying\nFresh basil\nSalt and pepper",
+      "chunk_type": "ingredients",
+      "page_start": 17,
+      "page_end": 17
+    },
+    {
+      "title": "Chicken Parmigiana",
+      "content": "Season chicken with salt and pepper. Dredge in flour, then egg, then breadcrumbs mixed with Parmesan.\nPan-fry in olive oil over medium heat until golden on both sides, about 3 minutes per side.\nSpread a layer of marinara in a baking dish, place chicken on top, cover with more sauce and mozzarella.\nBake at 200C/400F until cheese is melted and bubbling, about 15 minutes.\nGarnish with fresh basil and serve with pasta or a green salad.",
+      "chunk_type": "steps",
+      "page_start": 17,
+      "page_end": 17
+    },
+    {
+      "title": "Risotto alla Milanese",
+      "content": "320g Arborio rice\n1.2L chicken or vegetable stock, warm\n1 small onion, finely chopped\n100ml dry white wine\nPinch of saffron threads\n60g butter, divided\n50g grated Parmesan\n2 tbsp olive oil\nSalt to taste",
+      "chunk_type": "ingredients",
+      "page_start": 17,
+      "page_end": 18
+    },
+    {
+      "title": "Risotto alla Milanese",
+      "content": "Warm stock in a pot and keep it at a low simmer. Steep saffron in a few tablespoons of hot stock.\nHeat olive oil and half the butter, saute onion until translucent.\nAdd rice, toast 2 minutes until edges turn translucent, then deglaze with white wine.\nAdd warm stock one ladle at a time, stirring frequently, waiting for each addition to absorb.\nAfter about 18 minutes, stir in saffron stock, then remove from heat.\nBeat in remaining butter and Parmesan vigorously for a creamy finish. Season and serve immediately.",
+      "chunk_type": "steps",
+      "page_start": 17,
+      "page_end": 18
+    },
+    {
+      "title": "Lasagna alla Bolognese",
+      "content": "12 lasagna sheets, fresh or dried\n500g ground beef\n150g pancetta, diced\n1 onion, 1 carrot, 1 celery stalk, finely chopped\n400g canned crushed tomatoes\n1/2 cup red wine\n60g butter\n60g flour\n600ml milk\nNutmeg, salt, and pepper\n100g grated Parmesan",
+      "chunk_type": "ingredients",
+      "page_start": 18,
+      "page_end": 19
+    },
+    {
+      "title": "Lasagna alla Bolognese",
+      "content": "Cook pancetta until crisp, add chopped vegetables and cook until softened, about 8 minutes.\nAdd ground beef, brown well, then deglaze with red wine and reduce.\nStir in crushed tomatoes, season, and simmer uncovered 1 hour, stirring occasionally.\nFor bechamel, melt butter, whisk in flour, cook 2 minutes, then gradually whisk in milk until thickened. Season with nutmeg.\nLayer pasta sheets, meat sauce, and bechamel in a baking dish, finishing with bechamel and Parmesan.\nBake at 190C/375F for 35-40 minutes until golden and bubbling. Rest 10 minutes before slicing.",
+      "chunk_type": "steps",
+      "page_start": 18,
+      "page_end": 19
+    },
+    {
+      "title": "Osso Buco",
+      "content": "4 veal shanks, tied\nFlour for dredging\n4 tbsp olive oil\n1 onion, 1 carrot, 1 celery stalk, diced\n3 cloves garlic, minced\n1 cup white wine\n400g canned crushed tomatoes\n1 cup beef or veal stock\n1 bay leaf\nZest of 1 lemon\n2 tbsp chopped parsley\nSalt and pepper",
+      "chunk_type": "ingredients",
+      "page_start": 19,
+      "page_end": 19
+    },
+    {
+      "title": "Osso Buco",
+      "content": "Season shanks and dredge in flour. Sear in olive oil over high heat until browned on all sides, then set aside.\nIn the same pot, saute onion, carrot, and celery until softened, add garlic.\nDeglaze with white wine, scraping up browned bits, and reduce by half.\nReturn shanks to pot, add tomatoes, stock, and bay leaf. Cover and braise on low heat 2 hours until tender.\nMix lemon zest with chopped parsley for gremolata. Sprinkle over shanks just before serving.",
+      "chunk_type": "steps",
+      "page_start": 19,
+      "page_end": 19
+    },
+    {
+      "title": "Caprese Salad",
+      "content": "3 large ripe tomatoes, sliced\n250g fresh buffalo mozzarella, sliced\nFresh basil leaves\nExtra virgin olive oil",
+      "chunk_type": "ingredients",
+      "page_start": 19,
+      "page_end": 19
+    },
+    {
+      "title": "Caprese Salad",
+      "content": "",
+      "chunk_type": "steps",
+      "page_start": 19,
+      "page_end": 19
+    }
+  ]
+}

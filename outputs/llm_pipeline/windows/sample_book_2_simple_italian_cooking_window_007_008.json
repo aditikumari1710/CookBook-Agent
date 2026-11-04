@@ -1,0 +1,74 @@
+{
+  "recipes": [
+    {
+      "data_chunks": {
+        "title": "Spinach and Ricotta Toast",
+        "ingredients": "• 2 thick slices rustic bread\n• 1 cup fresh spinach\n• 1/2 cup ricotta\n• 1 small garlic clove, halved\n• 1 tsp olive oil\n• A pinch of nutmeg (optional)\n• Salt and black pepper",
+        "steps": "1. Toast the bread until crisp at the edges.\n2. Heat olive oil in a pan and wilt the spinach for 1–2 minutes. Season lightly.\n3. Mix ricotta with salt, pepper, and nutmeg if using.\n4. Rub the cut garlic over the warm toast, then spread ricotta on top.\n5. Add the spinach and serve immediately."
+      },
+      "metadata": {
+        "page_number": 7,
+        "level_of_flavour": "Medium",
+        "source": "sample_book_2_simple_italian_cooking.pdf - Page 7",
+        "flavour": "Salty"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "No-Bake Cocoa Mascarpone Cups",
+        "ingredients": "• 100 g mascarpone\n• 1/2 cup plain Greek yogurt\n• 1–2 tbsp honey or sugar, to taste\n• 1 tbsp unsweetened cocoa powder, plus extra to dust\n• 1/2 tsp vanilla extract\n• 2 plain biscuits, crumbled (optional)",
+        "steps": "1. Whisk mascarpone, yogurt, honey or sugar, and vanilla until smooth.\n2. Spoon the mixture into two small glasses. Add a little crumbled biscuit between layers if using.\n3. Dust the tops with cocoa powder.\n4. Chill for at least 30 minutes for a firmer texture, then serve cold."
+      },
+      "metadata": {
+        "page_number": 8,
+        "level_of_flavour": "Medium",
+        "source": "sample_book_2_simple_italian_cooking.pdf - Page 8",
+        "flavour": "Sweet"
+      }
+    }
+  ],
+  "chunks": [
+    {
+      "title": "Spinach and Ricotta Toast",
+      "content": "Spinach and Ricotta Toast\nCategory: Snack    Servings: 2\nPrep: 5 minutes    Cook: 8 minutes\nFlavour profile: Creamy, savoury\nIngredients\n• 2 thick slices rustic bread\n• 1 cup fresh spinach\n• 1/2 cup ricotta\n• 1 small garlic clove, halved\n• 1 tsp olive oil\n• A pinch of nutmeg (optional)\n• Salt and black pepper\nMethod\n1. Toast the bread until crisp at the edges.\n2. Heat olive oil in a pan and wilt the spinach for 1–2 minutes. Season lightly.\n3. Mix ricotta with salt, pepper, and nutmeg if using.\n4. Rub the cut garlic over the warm toast, then spread ricotta on top.\n5. Add the spinach and serve immediately.",
+      "chunk_type": "recipe",
+      "page_start": 7,
+      "page_end": 7
+    },
+    {
+      "title": "Spinach and Ricotta Toast",
+      "content": "• 2 thick slices rustic bread\n• 1 cup fresh spinach\n• 1/2 cup ricotta\n• 1 small garlic clove, halved\n• 1 tsp olive oil\n• A pinch of nutmeg (optional)\n• Salt and black pepper",
+      "chunk_type": "ingredients",
+      "page_start": 7,
+      "page_end": 7
+    },
+    {
+      "title": "Spinach and Ricotta Toast",
+      "content": "1. Toast the bread until crisp at the edges.\n2. Heat olive oil in a pan and wilt the spinach for 1–2 minutes. Season lightly.\n3. Mix ricotta with salt, pepper, and nutmeg if using.\n4. Rub the cut garlic over the warm toast, then spread ricotta on top.\n5. Add the spinach and serve immediately.",
+      "chunk_type": "steps",
+      "page_start": 7,
+      "page_end": 7
+    },
+    {
+      "title": "No-Bake Cocoa Mascarpone Cups",
+      "content": "No-Bake Cocoa Mascarpone Cups\nCategory: Dessert    Servings: 2\nPrep: 15 minutes    Cook: 0 minutes\nFlavour profile: Sweet, rich\nIngredients\n• 100 g mascarpone\n• 1/2 cup plain Greek yogurt\n• 1–2 tbsp honey or sugar, to taste\n• 1 tbsp unsweetened cocoa powder, plus extra to dust\n• 1/2 tsp vanilla extract\n• 2 plain biscuits, crumbled (optional)\nMethod\n1. Whisk mascarpone, yogurt, honey or sugar, and vanilla until smooth.\n2. Spoon the mixture into two small glasses. Add a little crumbled biscuit between layers if using.\n3. Dust the tops with cocoa powder.\n4. Chill for at least 30 minutes for a firmer texture, then serve cold.",
+      "chunk_type": "recipe",
+      "page_start": 8,
+      "page_end": 8
+    },
+    {
+      "title": "No-Bake Cocoa Mascarpone Cups",
+      "content": "• 100 g mascarpone\n• 1/2 cup plain Greek yogurt\n• 1–2 tbsp honey or sugar, to taste\n• 1 tbsp unsweetened cocoa powder, plus extra to dust\n• 1/2 tsp vanilla extract\n• 2 plain biscuits, crumbled (optional)",
+      "chunk_type": "ingredients",
+      "page_start": 8,
+      "page_end": 8
+    },
+    {
+      "title": "No-Bake Cocoa Mascarpone Cups",
+      "content": "1. Whisk mascarpone, yogurt, honey or sugar, and vanilla until smooth.\n2. Spoon the mixture into two small glasses. Add a little crumbled biscuit between layers if using.\n3. Dust the tops with cocoa powder.\n4. Chill for at least 30 minutes for a firmer texture, then serve cold.",
+      "chunk_type": "steps",
+      "page_start": 8,
+      "page_end": 8
+    }
+  ]
+}

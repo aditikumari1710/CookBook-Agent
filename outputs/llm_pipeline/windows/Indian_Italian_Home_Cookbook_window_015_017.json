@@ -1,0 +1,86 @@
+{
+  "recipes": [
+    {
+      "data_chunks": {
+        "title": "Spaghetti alla Carbonara",
+        "ingredients": "400g spaghetti\n150g guanciale or pancetta, diced\n4 large egg yolks, plus 1 whole egg\n100g Pecorino Romano, finely grated\nFreshly cracked black pepper\nSalt for pasta water",
+        "steps": "1. Bring a large pot of salted water to boil and cook spaghetti until al dente.\n2. Meanwhile, cook guanciale in a dry pan over medium heat until crisp and fat renders.\n3. Whisk egg yolks, whole egg, Pecorino, and plenty of black pepper in a bowl.\n4. Drain pasta, reserving 1 cup pasta water. Add hot pasta to the guanciale pan off heat.\n5. Quickly stir in the egg mixture, adding splashes of pasta water until glossy and creamy.\n6. Serve immediately with extra Pecorino and black pepper."
+      },
+      "metadata": {
+        "page_number": 16,
+        "level_of_flavour": "Medium",
+        "source": "Indian_Italian_Home_Cookbook.pdf - Page 16",
+        "flavour": "Salty"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Margherita Pizza",
+        "ingredients": "500g pizza flour (00 or bread flour)\n325ml warm water\n7g instant yeast\n10g salt\n1 tbsp olive oil\n200g crushed San Marzano tomatoes\n250g fresh mozzarella, torn\nFresh basil leaves\nExtra virgin olive oil",
+        "steps": "1. Mix flour, yeast, and salt. Add water and olive oil, knead 10 minutes until smooth and elastic.\n2. Cover and let rise until doubled, about 1.5 hours.\n3. Divide dough in two, shape into balls, and rest 20 minutes.\n4. Preheat oven with a pizza stone or steel to the highest setting, at least 250C/480F.\n5. Stretch dough into rounds, top with crushed tomatoes, torn mozzarella, and a drizzle of olive oil.\n6. Bake until crust is puffed and spotted with char, 6-10 minutes. Finish with fresh basil."
+      },
+      "metadata": {
+        "page_number": 16,
+        "level_of_flavour": "Medium",
+        "source": "Indian_Italian_Home_Cookbook.pdf - Page 16",
+        "flavour": "Sweet"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Chicken Parmigiana",
+        "ingredients": "4 boneless chicken breasts, pounded thin\n1 cup flour\n2 eggs, beaten\n1.5 cups breadcrumbs\n1/2 cup grated Parmesan\n3 cups marinara sauce\n250g mozzarella, sliced\nOlive oil for frying\nFresh basil\nSalt and pepper",
+        "steps": "1. Season chicken with salt and pepper. Dredge in flour, then egg, then breadcrumbs mixed with Parmesan.\n2. Pan-fry in olive oil over medium heat until golden on both sides, about 3 minutes per side.\n3. Spread a layer of marinara in a baking dish, place chicken on top, cover with more sauce and mozzarella.\n4. Bake at 200C/400F until cheese is melted and bubbling, about 15 minutes.\n5. Garnish with fresh basil and serve with pasta or a green salad."
+      },
+      "metadata": {
+        "page_number": 17,
+        "level_of_flavour": "Medium",
+        "source": "Indian_Italian_Home_Cookbook.pdf - Page 17",
+        "flavour": "Salty"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Risotto alla Milanese",
+        "ingredients": "320g Arborio rice\n1.2L chicken or vegetable stock, warm\n1 small onion, finely chopped",
+        "steps": ""
+      },
+      "metadata": {
+        "page_number": 17,
+        "level_of_flavour": "Medium",
+        "source": "Indian_Italian_Home_Cookbook.pdf - Page 17",
+        "flavour": "Salty"
+      }
+    }
+  ],
+  "chunks": [
+    {
+      "title": "Spaghetti alla Carbonara",
+      "content": "Spaghetti alla Carbonara\nServes 4 • 25 min\nINGREDIENTS\n400g spaghetti\n150g guanciale or pancetta, diced\n4 large egg yolks, plus 1 whole egg\n100g Pecorino Romano, finely grated\nFreshly cracked black pepper\nSalt for pasta water\nMETHOD\n1\nBring a large pot of salted water to boil and cook spaghetti until al dente.\n2\nMeanwhile, cook guanciale in a dry pan over medium heat until crisp and fat renders.\n3\nWhisk egg yolks, whole egg, Pecorino, and plenty of black pepper in a bowl.\n4\nDrain pasta, reserving 1 cup pasta water. Add hot pasta to the guanciale pan off heat.\n5\nQuickly stir in the egg mixture, adding splashes of pasta water until glossy and creamy.\n6\nServe immediately with extra Pecorino and black pepper.",
+      "chunk_type": "recipe",
+      "page_start": 16,
+      "page_end": 16
+    },
+    {
+      "title": "Margherita Pizza",
+      "content": "Margherita Pizza\nServes 2 pizzas • 2 hr (mostly proofing)\nINGREDIENTS\n500g pizza flour (00 or bread flour)\n325ml warm water\n7g instant yeast\n10g salt\n1 tbsp olive oil\n200g crushed San Marzano tomatoes\n250g fresh mozzarella, torn\nFresh basil leaves\nExtra virgin olive oil\nMETHOD\n1\nMix flour, yeast, and salt. Add water and olive oil, knead 10 minutes until smooth and elastic.\n2\nCover and let rise until doubled, about 1.5 hours.\n3\nDivide dough in two, shape into balls, and rest 20 minutes.\n4\nPreheat oven with a pizza stone or steel to the highest setting, at least 250C/480F.\n5\nStretch dough into rounds, top with crushed tomatoes, torn mozzarella, and a drizzle of olive oil.\n6\nBake until crust is puffed and spotted with char, 6-10 minutes. Finish with fresh basil.",
+      "chunk_type": "recipe",
+      "page_start": 16,
+      "page_end": 17
+    },
+    {
+      "title": "Chicken Parmigiana",
+      "content": "Chicken Parmigiana\nServes 4 • 45 min\nINGREDIENTS\n4 boneless chicken breasts, pounded thin\n1 cup flour\n2 eggs, beaten\n1.5 cups breadcrumbs\n1/2 cup grated Parmesan\n3 cups marinara sauce\n250g mozzarella, sliced\nOlive oil for frying\nFresh basil\nSalt and pepper\nMETHOD\n1\nSeason chicken with salt and pepper. Dredge in flour, then egg, then breadcrumbs mixed with Parmesan.\n2\nPan-fry in olive oil over medium heat until golden on both sides, about 3 minutes per side.\n3\nSpread a layer of marinara in a baking dish, place chicken on top, cover with more sauce and mozzarella.\n4\nBake at 200C/400F until cheese is melted and bubbling, about 15 minutes.\n5\nGarnish with fresh basil and serve with pasta or a green salad.",
+      "chunk_type": "recipe",
+      "page_start": 17,
+      "page_end": 17
+    },
+    {
+      "title": "Risotto alla Milanese",
+      "content": "Risotto alla Milanese\nServes 4 • 35 min\nINGREDIENTS\n320g Arborio rice\n1.2L chicken or vegetable stock, warm\n1 small onion, finely chopped",
+      "chunk_type": "recipe",
+      "page_start": 17,
+      "page_end": 17
+    }
+  ]
+}

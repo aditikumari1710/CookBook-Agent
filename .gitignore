@@ -1,0 +1,15 @@
+.env
+.md
+qdrant.py
+PYTHON_30_ADV
+
+# Environment variables
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Qdrant local database
+recipes_vector_store/

@@ -1,0 +1,52 @@
+{
+  "failures": [
+    {
+      "source_file": "Indian_Italian_Home_Cookbook.pdf",
+      "page_number": 20,
+      "stage": "cleaning",
+      "error": "No JSON object found."
+    },
+    {
+      "source_file": "Indian_Italian_Home_Cookbook.pdf",
+      "page_number": 5,
+      "page_end": 7,
+      "stage": "llm_extraction_and_chunking",
+      "error": "Expecting ',' delimiter: line 98 column 6 (char 7764)"
+    },
+    {
+      "source_file": "Indian_Italian_Home_Cookbook.pdf",
+      "page_number": 9,
+      "page_end": 11,
+      "stage": "llm_extraction_and_chunking",
+      "error": "Expecting ',' delimiter: line 97 column 6 (char 6791)"
+    },
+    {
+      "source_file": "Indian_Italian_Home_Cookbook.pdf",
+      "page_number": 17,
+      "page_end": 19,
+      "stage": "llm_extraction_and_chunking",
+      "error": "Expecting ',' delimiter: line 111 column 6 (char 8564)"
+    },
+    {
+      "source_file": "Indian_Italian_Home_Cookbook.pdf",
+      "page_number": 21,
+      "page_end": 23,
+      "stage": "llm_extraction_and_chunking",
+      "error": "Expecting ',' delimiter: line 105 column 6 (char 7751)"
+    },
+    {
+      "source_file": "sample_book_1_indian_home_cooking.pdf",
+      "page_number": 5,
+      "page_end": 7,
+      "stage": "llm_extraction_and_chunking",
+      "error": "No JSON object found."
+    },
+    {
+      "source_file": "sample_book_2_simple_italian_cooking.pdf",
+      "page_number": 3,
+      "page_end": 5,
+      "stage": "llm_extraction_and_chunking",
+      "error": "Expecting ',' delimiter: line 28 column 6 (char 2223)"
+    }
+  ]
+}

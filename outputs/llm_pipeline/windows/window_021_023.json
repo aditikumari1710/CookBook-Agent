@@ -1,0 +1,142 @@
+{
+  "recipes": [
+    {
+      "data_chunks": {
+        "title": "Tiramisu",
+        "ingredients": "6 egg yolks\n3/4 cup sugar\n500g mascarpone\n1.5 cups heavy cream, whipped\n2 cups strong espresso, cooled\n3 tbsp coffee liqueur, optional\n24 ladyfinger biscuits\nCocoa powder for dusting",
+        "steps": "1 Whisk egg yolks and sugar over a double boiler until pale and thickened, then cool slightly.\n2 Beat in mascarpone until smooth, then fold in whipped cream gently.\n3 Combine espresso and liqueur in a shallow dish. Quickly dip each ladyfinger and layer in a dish.\n4 Spread half the mascarpone mixture over the ladyfingers, repeat with a second layer."
+      },
+      "metadata": {
+        "page_number": 21,
+        "level_of_flavour": "Medium",
+        "source": "Cookbook - Page 21",
+        "flavour": "Sweet"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Eggplant Parmigiana",
+        "ingredients": "2 large eggplants, sliced into rounds\nSalt for sweating eggplant\nOlive oil for frying\n3 cups marinara sauce\n300g mozzarella, sliced\n100g grated Parmesan\nFresh basil leaves",
+        "steps": "1. Salt eggplant slices and let sit 30 minutes to draw out moisture, then pat dry.\n2. Pan-fry eggplant slices in olive oil until golden on both sides. Drain on paper towels.\n3. Spread a layer of marinara in a baking dish, layer eggplant, sauce, mozzarella, and basil, repeating layers.\n4. Top with a final layer of sauce and Parmesan.\n5. Bake at 190C/375F for 30 minutes until bubbling and golden. Rest 10 minutes before serving."
+      },
+      "metadata": {
+        "page_number": 22,
+        "level_of_flavour": "Medium",
+        "source": "Cookbook - Page 22",
+        "flavour": "Salty"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Fettuccine Alfredo",
+        "ingredients": "400g fettuccine\n6 tbsp unsalted butter\n1.5 cups grated Parmesan, plus more to serve\n1 cup reserved pasta water\nSalt and black pepper\nFresh parsley, optional",
+        "steps": "1. Cook fettuccine in salted boiling water until al dente. Reserve 1 cup pasta water before draining.\n2. Melt butter in a large pan over low heat.\n3. Add drained pasta to the pan along with a splash of pasta water and toss.\n4. Gradually add Parmesan while tossing continuously, adding more pasta water as needed until glossy and creamy.\n5. Season with black pepper and serve immediately with extra Parmesan."
+      },
+      "metadata": {
+        "page_number": 22,
+        "level_of_flavour": "Medium",
+        "source": "Cookbook - Page 22",
+        "flavour": "Salty"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Caponata",
+        "ingredients": "2 eggplants, cubed\nOlive oil for frying\n1 onion, chopped\n2 celery stalks, chopped\n400g canned diced tomatoes\n1/4 cup green olives, pitted and chopped\n2 tbsp capers\n3 tbsp red wine vinegar\n1 tbsp sugar\n2 tbsp pine nuts, toasted\nFresh basil, torn\nSalt to taste",
+        "steps": "1 Salt eggplant cubes and let drain 20 minutes, then pat dry and fry in olive oil until golden. Set aside.\n2 In the same pan, saute onion and celery until softened.\n3 Add tomatoes, olives, and capers, simmer 10 minutes.\n4 Stir in vinegar and sugar, cook 5 minutes until balanced and slightly syrupy.\n5 Fold in fried eggplant and pine nuts, cook 2 more minutes.\n6 Cool to room temperature, garnish with basil, and serve as a starter or side."
+      },
+      "metadata": {
+        "page_number": 23,
+        "level_of_flavour": "Medium",
+        "source": "Cookbook - Page 23",
+        "flavour": "Sweet"
+      }
+    }
+  ],
+  "chunks": [
+    {
+      "title": "Tiramisu",
+      "content": "Tiramisu\nServes 8 • 30 min + chilling\nINGREDIENTS\n6 egg yolks\n3/4 cup sugar\n500g mascarpone\n1.5 cups heavy cream, whipped\n2 cups strong espresso, cooled\n3 tbsp coffee liqueur, optional\n24 ladyfinger biscuits\nCocoa powder for dusting\nMETHOD\n1 Whisk egg yolks and sugar over a double boiler until pale and thickened, then cool slightly.\n2 Beat in mascarpone until smooth, then fold in whipped cream gently.\n3 Combine espresso and liqueur in a shallow dish. Quickly dip each ladyfinger and layer in a dish.\n4 Spread half the mascarpone mixture over the ladyfingers, repeat with a second layer.",
+      "chunk_type": "recipe",
+      "page_start": 21,
+      "page_end": 21
+    },
+    {
+      "title": "Tiramisu Ingredients",
+      "content": "6 egg yolks\n3/4 cup sugar\n500g mascarpone\n1.5 cups heavy cream, whipped\n2 cups strong espresso, cooled\n3 tbsp coffee liqueur, optional\n24 ladyfinger biscuits\nCocoa powder for dusting",
+      "chunk_type": "ingredients",
+      "page_start": 21,
+      "page_end": 21
+    },
+    {
+      "title": "Tiramisu Steps",
+      "content": "1 Whisk egg yolks and sugar over a double boiler until pale and thickened, then cool slightly.\n2 Beat in mascarpone until smooth, then fold in whipped cream gently.\n3 Combine espresso and liqueur in a shallow dish. Quickly dip each ladyfinger and layer in a dish.\n4 Spread half the mascarpone mixture over the ladyfingers, repeat with a second layer.",
+      "chunk_type": "steps",
+      "page_start": 21,
+      "page_end": 21
+    },
+    {
+      "title": "Eggplant Parmigiana",
+      "content": "Eggplant Parmigiana\nServes 6 • 1 hr\nINGREDIENTS\n2 large eggplants, sliced into rounds\nSalt for sweating eggplant\nOlive oil for frying\n3 cups marinara sauce\n300g mozzarella, sliced\n100g grated Parmesan\nFresh basil leaves\nMETHOD\n1. Salt eggplant slices and let sit 30 minutes to draw out moisture, then pat dry.\n2. Pan-fry eggplant slices in olive oil until golden on both sides. Drain on paper towels.\n3. Spread a layer of marinara in a baking dish, layer eggplant, sauce, mozzarella, and basil, repeating layers.\n4. Top with a final layer of sauce and Parmesan.\n5. Bake at 190C/375F for 30 minutes until bubbling and golden. Rest 10 minutes before serving.",
+      "chunk_type": "recipe",
+      "page_start": 22,
+      "page_end": 22
+    },
+    {
+      "title": "Eggplant Parmigiana Ingredients",
+      "content": "2 large eggplants, sliced into rounds\nSalt for sweating eggplant\nOlive oil for frying\n3 cups marinara sauce\n300g mozzarella, sliced\n100g grated Parmesan\nFresh basil leaves",
+      "chunk_type": "ingredients",
+      "page_start": 22,
+      "page_end": 22
+    },
+    {
+      "title": "Eggplant Parmigiana Steps",
+      "content": "1. Salt eggplant slices and let sit 30 minutes to draw out moisture, then pat dry.\n2. Pan-fry eggplant slices in olive oil until golden on both sides. Drain on paper towels.\n3. Spread a layer of marinara in a baking dish, layer eggplant, sauce, mozzarella, and basil, repeating layers.\n4. Top with a final layer of sauce and Parmesan.\n5. Bake at 190C/375F for 30 minutes until bubbling and golden. Rest 10 minutes before serving.",
+      "chunk_type": "steps",
+      "page_start": 22,
+      "page_end": 22
+    },
+    {
+      "title": "Fettuccine Alfredo",
+      "content": "Fettuccine Alfredo\nServes 4 • 20 min\nINGREDIENTS\n400g fettuccine\n6 tbsp unsalted butter\n1.5 cups grated Parmesan, plus more to serve\n1 cup reserved pasta water\nSalt and black pepper\nFresh parsley, optional\nMETHOD\n1. Cook fettuccine in salted boiling water until al dente. Reserve 1 cup pasta water before draining.\n2. Melt butter in a large pan over low heat.\n3. Add drained pasta to the pan along with a splash of pasta water and toss.\n4. Gradually add Parmesan while tossing continuously, adding more pasta water as needed until glossy and creamy.\n5. Season with black pepper and serve immediately with extra Parmesan.",
+      "chunk_type": "recipe",
+      "page_start": 22,
+      "page_end": 23
+    },
+    {
+      "title": "Fettuccine Alfredo Ingredients",
+      "content": "400g fettuccine\n6 tbsp unsalted butter\n1.5 cups grated Parmesan, plus more to serve\n1 cup reserved pasta water\nSalt and black pepper\nFresh parsley, optional",
+      "chunk_type": "ingredients",
+      "page_start": 22,
+      "page_end": 22
+    },
+    {
+      "title": "Fettuccine Alfredo Steps",
+      "content": "1. Cook fettuccine in salted boiling water until al dente. Reserve 1 cup pasta water before draining.\n2. Melt butter in a large pan over low heat.\n3. Add drained pasta to the pan along with a splash of pasta water and toss.\n4. Gradually add Parmesan while tossing continuously, adding more pasta water as needed until glossy and creamy.\n5. Season with black pepper and serve immediately with extra Parmesan.",
+      "chunk_type": "steps",
+      "page_start": 22,
+      "page_end": 23
+    },
+    {
+      "title": "Caponata",
+      "content": "Caponata\nServes 6 • 45 min\nINGREDIENTS\n2 eggplants, cubed\nOlive oil for frying\n1 onion, chopped\n2 celery stalks, chopped\n400g canned diced tomatoes\n1/4 cup green olives, pitted and chopped\n2 tbsp capers\n3 tbsp red wine vinegar\n1 tbsp sugar\n2 tbsp pine nuts, toasted\nFresh basil, torn\nSalt to taste\nMETHOD\n1 Salt eggplant cubes and let drain 20 minutes, then pat dry and fry in olive oil until golden. Set aside.\n2 In the same pan, saute onion and celery until softened.\n3 Add tomatoes, olives, and capers, simmer 10 minutes.\n4 Stir in vinegar and sugar, cook 5 minutes until balanced and slightly syrupy.\n5 Fold in fried eggplant and pine nuts, cook 2 more minutes.\n6 Cool to room temperature, garnish with basil, and serve as a starter or side.",
+      "chunk_type": "recipe",
+      "page_start": 23,
+      "page_end": 23
+    },
+    {
+      "title": "Caponata Ingredients",
+      "content": "2 eggplants, cubed\nOlive oil for frying\n1 onion, chopped\n2 celery stalks, chopped\n400g canned diced tomatoes\n1/4 cup green olives, pitted and chopped\n2 tbsp capers\n3 tbsp red wine vinegar\n1 tbsp sugar\n2 tbsp pine nuts, toasted\nFresh basil, torn\nSalt to taste",
+      "chunk_type": "ingredients",
+      "page_start": 23,
+      "page_end": 23
+    },
+    {
+      "title": "Caponata Steps",
+      "content": "1 Salt eggplant cubes and let drain 20 minutes, then pat dry and fry in olive oil until golden. Set aside.\n2 In the same pan, saute onion and celery until softened.\n3 Add tomatoes, olives, and capers, simmer 10 minutes.\n4 Stir in vinegar and sugar, cook 5 minutes until balanced and slightly syrupy.\n5 Fold in fried eggplant and pine nuts, cook 2 more minutes.\n6 Cool to room temperature, garnish with basil, and serve as a starter or side.",
+      "chunk_type": "steps",
+      "page_start": 23,
+      "page_end": 23
+    }
+  ]
+}

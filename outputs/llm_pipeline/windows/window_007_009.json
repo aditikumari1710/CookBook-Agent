@@ -1,0 +1,169 @@
+{
+  "recipes": [
+    {
+      "data_chunks": {
+        "title": "Chicken Biryani",
+        "ingredients": "600g chicken, bone-in pieces\n2 cups basmati rice, soaked 30 min\n1 cup yogurt\n2 onions, thinly sliced and fried crisp\n2 tsp biryani masala\n1 tsp turmeric\n1 tbsp ginger-garlic paste\n4 tbsp ghee\n1/2 cup mint leaves\n1/2 cup cilantro\nPinch of saffron soaked in 3 tbsp warm milk\n4 green cardamom, 2 bay leaves, 1 cinnamon stick\nSalt to taste",
+        "steps": "Marinate chicken with yogurt, biryani masala, turmeric, ginger-garlic paste, and salt for 1 hour.\nPar-boil rice with whole spices until 70% cooked; drain.\nIn a heavy pot, cook marinated chicken in 2 tbsp ghee until nearly done, about 15 minutes.\nLayer half the rice over chicken, scatter half the fried onions, mint, and cilantro.\nAdd remaining rice, top with saffron milk, remaining ghee, onions, and herbs.\nCover tightly and cook on low heat (dum) for 25 minutes. Rest 10 minutes before fluffing and serving."
+      },
+      "metadata": {
+        "page_number": 7,
+        "level_of_flavour": "Medium",
+        "source": "Cookbook - Page 7",
+        "flavour": "Spicy"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Dal Tadka",
+        "ingredients": "1 cup toor dal (split pigeon peas), rinsed\n1/4 tsp turmeric\n3 tbsp ghee\n1 tsp cumin seeds\n3 cloves garlic, sliced\n1 dried red chili\n1 tomato, chopped\n1 tsp red chili powder\nPinch of asafoetida (hing)\nSalt to taste\nFresh cilantro",
+        "steps": "1. Pressure cook dal with turmeric, salt, and 3 cups water until soft, about 15 minutes. Whisk smooth.\n2. Heat ghee in a small pan, crackle cumin seeds, add garlic and dried chili until golden.\n3. Add hing and tomato, cook until softened, then stir in chili powder.\n4. Pour tempering over the dal, simmer 5 minutes, and garnish with cilantro."
+      },
+      "metadata": {
+        "page_number": 8,
+        "level_of_flavour": "Medium",
+        "source": "Cookbook - Page 8",
+        "flavour": "Spicy"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Aloo Gobi",
+        "ingredients": "2 potatoes, cubed\n1 small cauliflower, cut into florets\n3 tbsp oil\n1 tsp cumin seeds\n1 onion, chopped\n2 tomatoes, chopped\n1 tsp turmeric\n1 tsp coriander powder\n1/2 tsp chili powder\n1 tsp ginger, grated\nSalt to taste\nCilantro for garnish",
+        "steps": "1. Heat oil, crackle cumin seeds, saute onion and ginger until soft.\n2. Add turmeric, coriander, and chili powder, cook 30 seconds.\n3. Add tomatoes, cook until pulpy, then add potatoes and cauliflower with salt.\n4. Cover and cook on medium-low, stirring occasionally, until vegetables are tender, about 18 minutes.\n5. Garnish with cilantro and serve with roti."
+      },
+      "metadata": {
+        "page_number": 8,
+        "level_of_flavour": "Medium",
+        "source": "Cookbook - Page 8",
+        "flavour": "Spicy"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Tandoori Chicken",
+        "ingredients": "8 chicken drumsticks, skin scored\n1 cup yogurt\n2 tbsp lemon juice\n1 tbsp ginger-garlic paste\n2 tsp tandoori masala\n1 tsp paprika\n1/2 tsp turmeric\n1 tbsp mustard oil or vegetable oil\nSalt to taste",
+        "steps": "1. Whisk yogurt with lemon juice, ginger-garlic paste, all spices, oil, and salt.\n2. Coat chicken well and marinate at least 4 hours, ideally overnight.\n3. Preheat oven or grill to high heat (240C/460F).\n4. Roast or grill chicken, turning once, until charred and cooked through, about 25 minutes.\n5. Rest 5 minutes, then serve with lemon wedges and sliced onions."
+      },
+      "metadata": {
+        "page_number": 9,
+        "level_of_flavour": "Medium",
+        "source": "Cookbook - Page 9",
+        "flavour": "Spicy"
+      }
+    },
+    {
+      "data_chunks": {
+        "title": "Vegetable Samosas",
+        "ingredients": "2 cups all-purpose flour\n4 tbsp oil, plus more for frying\n1/2 tsp ajwain (carom seeds)\n3 potatoes, boiled and mashed",
+        "steps": "Not provided in the supplied text."
+      },
+      "metadata": {
+        "page_number": 9,
+        "level_of_flavour": "Medium",
+        "source": "Cookbook - Page 9",
+        "flavour": "Salty"
+      }
+    }
+  ],
+  "chunks": [
+    {
+      "title": "Chicken Biryani",
+      "content": "Chicken Biryani\nServes 6 • 1 hr 30 min\nINGREDIENTS\n600g chicken, bone-in pieces\n2 cups basmati rice, soaked 30 min\n1 cup yogurt\n2 onions, thinly sliced and fried crisp\n2 tsp biryani masala\n1 tsp turmeric\n1 tbsp ginger-garlic paste\n4 tbsp ghee\n1/2 cup mint leaves\n1/2 cup cilantro\nPinch of saffron soaked in 3 tbsp warm milk\n4 green cardamom, 2 bay leaves, 1 cinnamon stick\nSalt to taste\nMETHOD\nMarinate chicken with yogurt, biryani masala, turmeric, ginger-garlic paste, and salt for 1 hour.\nPar-boil rice with whole spices until 70% cooked; drain.\nIn a heavy pot, cook marinated chicken in 2 tbsp ghee until nearly done, about 15 minutes.\nLayer half the rice over chicken, scatter half the fried onions, mint, and cilantro.\nAdd remaining rice, top with saffron milk, remaining ghee, onions, and herbs.\nCover tightly and cook on low heat (dum) for 25 minutes. Rest 10 minutes before fluffing and serving.",
+      "chunk_type": "recipe",
+      "page_start": 7,
+      "page_end": 7
+    },
+    {
+      "title": "Chicken Biryani - Ingredients",
+      "content": "600g chicken, bone-in pieces\n2 cups basmati rice, soaked 30 min\n1 cup yogurt\n2 onions, thinly sliced and fried crisp\n2 tsp biryani masala\n1 tsp turmeric\n1 tbsp ginger-garlic paste\n4 tbsp ghee\n1/2 cup mint leaves\n1/2 cup cilantro\nPinch of saffron soaked in 3 tbsp warm milk\n4 green cardamom, 2 bay leaves, 1 cinnamon stick\nSalt to taste",
+      "chunk_type": "ingredients",
+      "page_start": 7,
+      "page_end": 7
+    },
+    {
+      "title": "Chicken Biryani - Steps",
+      "content": "Marinate chicken with yogurt, biryani masala, turmeric, ginger-garlic paste, and salt for 1 hour.\nPar-boil rice with whole spices until 70% cooked; drain.\nIn a heavy pot, cook marinated chicken in 2 tbsp ghee until nearly done, about 15 minutes.\nLayer half the rice over chicken, scatter half the fried onions, mint, and cilantro.\nAdd remaining rice, top with saffron milk, remaining ghee, onions, and herbs.\nCover tightly and cook on low heat (dum) for 25 minutes. Rest 10 minutes before fluffing and serving.",
+      "chunk_type": "steps",
+      "page_start": 7,
+      "page_end": 7
+    },
+    {
+      "title": "Dal Tadka",
+      "content": "Dal Tadka\nINGREDIENTS\n1 cup toor dal (split pigeon peas), rinsed\n1/4 tsp turmeric\n3 tbsp ghee\n1 tsp cumin seeds\n3 cloves garlic, sliced\n1 dried red chili\n1 tomato, chopped\n1 tsp red chili powder\nPinch of asafoetida (hing)\nSalt to taste\nFresh cilantro\nMETHOD\n1. Pressure cook dal with turmeric, salt, and 3 cups water until soft, about 15 minutes. Whisk smooth.\n2. Heat ghee in a small pan, crackle cumin seeds, add garlic and dried chili until golden.\n3. Add hing and tomato, cook until softened, then stir in chili powder.\n4. Pour tempering over the dal, simmer 5 minutes, and garnish with cilantro.",
+      "chunk_type": "recipe",
+      "page_start": 8,
+      "page_end": 8
+    },
+    {
+      "title": "Dal Tadka - Ingredients",
+      "content": "1 cup toor dal (split pigeon peas), rinsed\n1/4 tsp turmeric\n3 tbsp ghee\n1 tsp cumin seeds\n3 cloves garlic, sliced\n1 dried red chili\n1 tomato, chopped\n1 tsp red chili powder\nPinch of asafoetida (hing)\nSalt to taste\nFresh cilantro",
+      "chunk_type": "ingredients",
+      "page_start": 8,
+      "page_end": 8
+    },
+    {
+      "title": "Dal Tadka - Steps",
+      "content": "1. Pressure cook dal with turmeric, salt, and 3 cups water until soft, about 15 minutes. Whisk smooth.\n2. Heat ghee in a small pan, crackle cumin seeds, add garlic and dried chili until golden.\n3. Add hing and tomato, cook until softened, then stir in chili powder.\n4. Pour tempering over the dal, simmer 5 minutes, and garnish with cilantro.",
+      "chunk_type": "steps",
+      "page_start": 8,
+      "page_end": 8
+    },
+    {
+      "title": "Aloo Gobi",
+      "content": "Aloo Gobi\nServes 4 • 30 min\nINGREDIENTS\n2 potatoes, cubed\n1 small cauliflower, cut into florets\n3 tbsp oil\n1 tsp cumin seeds\n1 onion, chopped\n2 tomatoes, chopped\n1 tsp turmeric\n1 tsp coriander powder\n1/2 tsp chili powder\n1 tsp ginger, grated\nSalt to taste\nCilantro for garnish\nMETHOD\n1. Heat oil, crackle cumin seeds, saute onion and ginger until soft.\n2. Add turmeric, coriander, and chili powder, cook 30 seconds.\n3. Add tomatoes, cook until pulpy, then add potatoes and cauliflower with salt.\n4. Cover and cook on medium-low, stirring occasionally, until vegetables are tender, about 18 minutes.\n5. Garnish with cilantro and serve with roti.",
+      "chunk_type": "recipe",
+      "page_start": 8,
+      "page_end": 9
+    },
+    {
+      "title": "Aloo Gobi - Ingredients",
+      "content": "2 potatoes, cubed\n1 small cauliflower, cut into florets\n3 tbsp oil\n1 tsp cumin seeds\n1 onion, chopped\n2 tomatoes, chopped\n1 tsp turmeric\n1 tsp coriander powder\n1/2 tsp chili powder\n1 tsp ginger, grated\nSalt to taste\nCilantro for garnish",
+      "chunk_type": "ingredients",
+      "page_start": 8,
+      "page_end": 9
+    },
+    {
+      "title": "Aloo Gobi - Steps",
+      "content": "1. Heat oil, crackle cumin seeds, saute onion and ginger until soft.\n2. Add turmeric, coriander, and chili powder, cook 30 seconds.\n3. Add tomatoes, cook until pulpy, then add potatoes and cauliflower with salt.\n4. Cover and cook on medium-low, stirring occasionally, until vegetables are tender, about 18 minutes.\n5. Garnish with cilantro and serve with roti.",
+      "chunk_type": "steps",
+      "page_start": 8,
+      "page_end": 9
+    },
+    {
+      "title": "Tandoori Chicken",
+      "content": "Tandoori Chicken\nServes 4 • 40 min + marinating\nINGREDIENTS\n8 chicken drumsticks, skin scored\n1 cup yogurt\n2 tbsp lemon juice\n1 tbsp ginger-garlic paste\n2 tsp tandoori masala\n1 tsp paprika\n1/2 tsp turmeric\n1 tbsp mustard oil or vegetable oil\nSalt to taste\nMETHOD\n1. Whisk yogurt with lemon juice, ginger-garlic paste, all spices, oil, and salt.\n2. Coat chicken well and marinate at least 4 hours, ideally overnight.\n3. Preheat oven or grill to high heat (240C/460F).\n4. Roast or grill chicken, turning once, until charred and cooked through, about 25 minutes.\n5. Rest 5 minutes, then serve with lemon wedges and sliced onions.",
+      "chunk_type": "recipe",
+      "page_start": 9,
+      "page_end": 9
+    },
+    {
+      "title": "Tandoori Chicken - Ingredients",
+      "content": "8 chicken drumsticks, skin scored\n1 cup yogurt\n2 tbsp lemon juice\n1 tbsp ginger-garlic paste\n2 tsp tandoori masala\n1 tsp paprika\n1/2 tsp turmeric\n1 tbsp mustard oil or vegetable oil\nSalt to taste",
+      "chunk_type": "ingredients",
+      "page_start": 9,
+      "page_end": 9
+    },
+    {
+      "title": "Tandoori Chicken - Steps",
+      "content": "1. Whisk yogurt with lemon juice, ginger-garlic paste, all spices, oil, and salt.\n2. Coat chicken well and marinate at least 4 hours, ideally overnight.\n3. Preheat oven or grill to high heat (240C/460F).\n4. Roast or grill chicken, turning once, until charred and cooked through, about 25 minutes.\n5. Rest 5 minutes, then serve with lemon wedges and sliced onions.",
+      "chunk_type": "steps",
+      "page_start": 9,
+      "page_end": 9
+    },
+    {
+      "title": "Vegetable Samosas",
+      "content": "Vegetable Samosas\nServes 16 • 1 hr\nINGREDIENTS\n2 cups all-purpose flour\n4 tbsp oil, plus more for frying\n1/2 tsp ajwain (carom seeds)\n3 potatoes, boiled and mashed",
+      "chunk_type": "recipe",
+      "page_start": 9,
+      "page_end": 9
+    },
+    {
+      "title": "Vegetable Samosas - Ingredients",
+      "content": "2 cups all-purpose flour\n4 tbsp oil, plus more for frying\n1/2 tsp ajwain (carom seeds)\n3 potatoes, boiled and mashed",
+      "chunk_type": "ingredients",
+      "page_start": 9,
+      "page_end": 9
+    }
+  ]
+}
