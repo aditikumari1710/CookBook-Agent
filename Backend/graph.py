@@ -194,6 +194,259 @@ def tool_calling(state: OverallState) -> dict:
 
     user_query = state["user_query"]
 
+    retrieved_rank = {}
+    chunk_data = {}
+
+    # Helper function to extract text from payload
+    def get_chunk_text(payload):
+
+        text = payload.get("text", "")
+
+        if not text:
+            text = (
+                f"Recipe: {payload.get('title', '')}\n"
+                f"Ingredients: {payload.get('ingredients', '')}\n"
+                f"Steps: {payload.get('steps', '')}"
+            )
+
+        return text
+
+    # Helper function to log retrieved chunks
+    def log_retrieval(stage, points):
+
+        print(f"\n{'=' * 70}")
+        print(f"{stage}")
+        print(f"{'=' * 70}")
+
+        print(f"Total chunks retrieved: {len(points)}")
+
+        for rank, point in enumerate(points, start=1):
+
+            payload = point.payload or {}
+
+            chunk_id = payload.get("chunk_id", point.id)
+
+            print(f"\n--- Rank {rank} ---")
+            print(f"Chunk ID: {chunk_id}")
+            print(f"Qdrant Point ID: {point.id}")
+            print(f"Similarity Score: {point.score}")
+
+            print("\nChunk Text:")
+            print(get_chunk_text(payload))
+
+            print("\nMetadata:")
+            print(payload.get("metadata", {}))
+
+        print(f"\n{'=' * 70}\n")
+
+    # ========================================================
+    # 1. DENSE RETRIEVAL
+    # ========================================================
+
+    dense_vector = list(
+        embedding_model.query_embed(user_query)
+    )[0].tolist()
+
+    if len(dense_vector) != DIM:
+        raise ValueError(
+            f"Expected dimension {DIM}, "
+            f"received {len(dense_vector)}"
+        )
+
+    dense_response = client.query_points(
+        collection_name=DENSE_COLLECTION,
+        query=dense_vector,
+        limit=RETRIEVAL_K,
+        with_payload=True,
+    )
+
+    # Log all dense retrieved chunks
+    log_retrieval(
+        "DENSE RETRIEVAL RESULTS",
+        dense_response.points
+    )
+
+    for rank, point in enumerate(
+        dense_response.points,
+        start=1
+    ):
+
+        payload = point.payload or {}
+
+        chunk_id = str(
+            payload.get("chunk_id", point.id)
+        )
+
+        if chunk_id not in retrieved_rank:
+            retrieved_rank[chunk_id] = [None, None]
+
+        # Index 0 = sparse rank
+        # Index 1 = dense rank
+        retrieved_rank[chunk_id][1] = rank
+
+        chunk_data[chunk_id] = {
+            "id": chunk_id,
+            "text": get_chunk_text(payload),
+            "metadata": payload.get("metadata", {}),
+            "dense_score": point.score,
+            "sparse_score": None,
+        }
+
+    # ========================================================
+    # 2. SPARSE RETRIEVAL
+    # ========================================================
+
+    sparse_vector = list(
+        sparse_embedding_model.query_embed(user_query)
+    )[0]
+
+    sparse_response = client.query_points(
+        collection_name=SPARSE_COLLECTION,
+        query=models.SparseVector(
+            indices=sparse_vector.indices.tolist(),
+            values=sparse_vector.values.tolist(),
+        ),
+        using="sparse",
+        limit=RETRIEVAL_K,
+        with_payload=True,
+    )
+
+    # Log all sparse retrieved chunks
+    log_retrieval(
+        "SPARSE RETRIEVAL RESULTS",
+        sparse_response.points
+    )
+
+    for rank, point in enumerate(
+        sparse_response.points,
+        start=1
+    ):
+
+        payload = point.payload or {}
+
+        chunk_id = str(
+            payload.get("chunk_id", point.id)
+        )
+
+        if chunk_id not in retrieved_rank:
+            retrieved_rank[chunk_id] = [None, None]
+
+        # Index 0 = sparse rank
+        retrieved_rank[chunk_id][0] = rank
+
+        text = get_chunk_text(payload)
+
+        if chunk_id not in chunk_data:
+
+            chunk_data[chunk_id] = {
+                "id": chunk_id,
+                "text": text,
+                "metadata": payload.get("metadata", {}),
+                "dense_score": None,
+                "sparse_score": point.score,
+            }
+
+        else:
+
+            chunk_data[chunk_id]["sparse_score"] = (
+                point.score
+            )
+
+            if not chunk_data[chunk_id]["text"]:
+                chunk_data[chunk_id]["text"] = text
+
+    # ========================================================
+    # 3. MERGED RETRIEVAL RESULTS
+    # ========================================================
+
+    print("\n" + "=" * 70)
+    print("MERGED DENSE + SPARSE RETRIEVAL")
+    print("=" * 70)
+
+    print(f"Unique chunks retrieved: {len(retrieved_rank)}")
+
+    for chunk_id, ranks in retrieved_rank.items():
+
+        sparse_rank, dense_rank = ranks
+
+        print(f"\nChunk ID: {chunk_id}")
+        print(f"Dense Rank: {dense_rank}")
+        print(f"Sparse Rank: {sparse_rank}")
+
+    # ========================================================
+    # 4. RECIPROCAL RANK FUSION
+    # ========================================================
+
+    # Get RRF scores for all unique candidates
+    all_ranked_chunks = rank_chunk(
+        retrieved_chunks=retrieved_rank,
+        top_n=len(retrieved_rank),
+    )
+
+    print("\n" + "=" * 70)
+    print("ALL RRF-RANKED CANDIDATES")
+    print("=" * 70)
+
+    for rank, (chunk_id, rrf_score) in enumerate(
+        all_ranked_chunks,
+        start=1
+    ):
+
+        print(f"\nRRF Rank: {rank}")
+        print(f"Chunk ID: {chunk_id}")
+        print(f"RRF Score: {rrf_score:.6f}")
+        print(f"Dense Rank: {retrieved_rank[chunk_id][1]}")
+        print(f"Sparse Rank: {retrieved_rank[chunk_id][0]}")
+
+    # Select final top 3
+    ranked_chunks = all_ranked_chunks[:FINAL_TOP_N]
+
+    # ========================================================
+    # 5. FINAL TOP 3 CHUNKS
+    # ========================================================
+
+    final_chunks = []
+
+    print("\n" + "=" * 70)
+    print(f"FINAL TOP {FINAL_TOP_N} CHUNKS SENT TO LLM")
+    print("=" * 70)
+
+    for rank, (chunk_id, rrf_score) in enumerate(
+        ranked_chunks,
+        start=1
+    ):
+
+        chunk = chunk_data[chunk_id].copy()
+
+        chunk["rrf_score"] = rrf_score
+
+        final_chunks.append(chunk)
+
+        print(f"\nFinal Rank: {rank}")
+        print(f"Chunk ID: {chunk['id']}")
+        print(f"RRF Score: {chunk['rrf_score']:.6f}")
+        print(f"Dense Score: {chunk['dense_score']}")
+        print(f"Sparse Score: {chunk['sparse_score']}")
+
+        print("\nChunk Text:")
+        print(chunk["text"])
+
+        print("\nMetadata:")
+        print(chunk["metadata"])
+
+    print("\n" + "=" * 70)
+    print("RETRIEVAL COMPLETED")
+    print("=" * 70 + "\n")
+
+    return {
+        "retrieved_chunks": final_chunks
+    }
+
+'''
+def tool_calling(state: OverallState) -> dict:
+
+    user_query = state["user_query"]
+
     # Dictionary containing chunk ranks
     # Format: {chunk_id: [sparse_rank, dense_rank]}
     retrieved_rank = {}
@@ -221,7 +474,7 @@ def tool_calling(state: OverallState) -> dict:
         limit=RETRIEVAL_K,
         with_payload=True,
     )
-
+    
     for rank, point in enumerate(
         dense_response.points,
         start=1
@@ -269,24 +522,14 @@ def tool_calling(state: OverallState) -> dict:
     sparse_vector = list(
         sparse_embedding_model.query_embed(user_query)
     )[0]
-    '''
-    sparse_response = client.query_points(
-        collection_name=SPARSE_COLLECTION,
-        query=models.SparseVector(
-            indices=sparse_vector.indices.tolist(),
-            values=sparse_vector.values.tolist(),
-        ),
-        limit=RETRIEVAL_K,
-        with_payload=True,
-    )
-    '''
+   
     sparse_response = client.query_points(
     collection_name=SPARSE_COLLECTION,
     query=models.SparseVector(
         indices=sparse_vector.indices.tolist(),
         values=sparse_vector.values.tolist(),
     ),
-    using="sparse",  # IMPORTANT: match Qdrant collection name
+    using="sparse", 
     limit=RETRIEVAL_K,
     with_payload=True,
 )
@@ -371,7 +614,7 @@ def tool_calling(state: OverallState) -> dict:
         "retrieved_chunks": final_chunks
     }
 
-
+'''
 # ============================================================
 # 7. GENERATE ANSWER
 # ============================================================
