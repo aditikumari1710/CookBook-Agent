@@ -1,8 +1,3 @@
-#Step1: Read data and extract text
-#Step2: Get Data->Cleaning->Chunk+metadata->Store in Vector DB
-#Step3: Build an api system(to interact with chunk):Save result (memory sharing)
-#Step4: Evaluation perform
-#Step5: Optimize
 
 
 import sys
